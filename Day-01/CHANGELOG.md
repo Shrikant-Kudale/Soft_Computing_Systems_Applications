@@ -11,3 +11,4 @@
 - 2026-01-01 11:20:49 - Add Hard Computing vs. Soft Computing Paradigms overview and learning objectives
 - 2026-01-01 11:46:58 - Add demo walkthrough script output notes for Hard Computing vs. Soft Computing Paradigms
 - 2026-01-01 13:14:39 - Document mathematical formulation for Hard Computing vs. Soft Computing Paradigms
+- 2026-01-01 13:14:42 - Update algorithm walkthrough steps for Hard Computing vs. Soft Computing Paradigms
