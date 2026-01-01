@@ -1,0 +1,453 @@
+{
+  "name": "Soft-Computing-Systems-Daily-Applications",
+  "description": "31-day sprint on soft computing: fuzzy logic, neural networks, evolutionary and swarm optimisation, rough sets, evidence theory and hybrid systems with everyday applications.",
+  "topics": [
+    "soft-computing",
+    "fuzzy-logic",
+    "neural-networks",
+    "genetic-algorithm",
+    "pso",
+    "aco",
+    "anfis",
+    "rough-sets",
+    "dempster-shafer",
+    "python",
+    "numpy"
+  ],
+  "target_month": "2026-01",
+  "date_range": {
+    "start": "2026-01-01",
+    "end": "2026-01-31"
+  },
+  "author": {
+    "name": "Shree",
+    "timezone": "Asia/Kolkata (+05:30)"
+  },
+  "manifest": [
+    {
+      "day": 1,
+      "folder": "Day-01",
+      "date": "2026-01-01",
+      "topic": "Hard Computing vs. Soft Computing Paradigms",
+      "files": [
+        "README.md",
+        ".gitignore",
+        "requirements.txt",
+        "repo_metadata.json",
+        "backdate_commit_pipeline.py",
+        "softcomp_lib/__init__.py",
+        "Day-01/README.md",
+        "Day-01/metadata.json",
+        "Day-01/paradigm_comparison.md",
+        "Day-01/sensor_readings.csv",
+        "Day-01/hard_vs_soft.py"
+      ]
+    },
+    {
+      "day": 2,
+      "folder": "Day-02",
+      "date": "2026-01-02",
+      "topic": "Crisp Sets vs. Fuzzy Sets & Membership Functions",
+      "files": [
+        "Day-02/README.md",
+        "Day-02/metadata.json",
+        "Day-02/membership_functions.py",
+        "Day-02/set_properties.py"
+      ]
+    },
+    {
+      "day": 3,
+      "folder": "Day-03",
+      "date": "2026-01-03",
+      "topic": "Fuzzy Set Operations, T-Norms, S-Norms & Hedges",
+      "files": [
+        "Day-03/README.md",
+        "Day-03/metadata.json",
+        "Day-03/phones.csv",
+        "Day-03/fuzzy_operations.py",
+        "Day-03/query_engine.py"
+      ]
+    },
+    {
+      "day": 4,
+      "folder": "Day-04",
+      "date": "2026-01-04",
+      "topic": "Fuzzy Relations, Cartesian Products & Max-Min Composition",
+      "files": [
+        "Day-04/README.md",
+        "Day-04/metadata.json",
+        "Day-04/symptom_disease_relation.csv",
+        "Day-04/fuzzy_relations.py",
+        "Day-04/symptom_diagnosis.py"
+      ]
+    },
+    {
+      "day": 5,
+      "folder": "Day-05",
+      "date": "2026-01-05",
+      "topic": "Fuzzification & Defuzzification Techniques",
+      "files": [
+        "Day-05/README.md",
+        "Day-05/metadata.json",
+        "Day-05/defuzzification.py",
+        "Day-05/fuzzification.py"
+      ]
+    },
+    {
+      "day": 6,
+      "folder": "Day-06",
+      "date": "2026-01-06",
+      "topic": "Mamdani Fuzzy Inference System (FIS) Engine",
+      "files": [
+        "softcomp_lib/fuzzy.py",
+        "Day-06/README.md",
+        "Day-06/metadata.json",
+        "Day-06/tipper_rules.json",
+        "Day-06/mamdani_engine.py",
+        "Day-06/tipper_demo.py"
+      ]
+    },
+    {
+      "day": 7,
+      "folder": "Day-07",
+      "date": "2026-01-07",
+      "topic": "Takagi-Sugeno-Kang (TSK) Fuzzy Models",
+      "files": [
+        "Day-07/README.md",
+        "Day-07/metadata.json",
+        "Day-07/compare_mamdani_sugeno.py",
+        "Day-07/sugeno_fis.py"
+      ]
+    },
+    {
+      "day": 8,
+      "folder": "Day-08",
+      "date": "2026-01-08",
+      "topic": "Daily Use Case: Fuzzy Logic Smart Washing Machine Controller",
+      "files": [
+        "Day-08/README.md",
+        "Day-08/metadata.json",
+        "Day-08/laundry_scenarios.csv",
+        "Day-08/washing_rules.json",
+        "Day-08/washing_machine.py"
+      ]
+    },
+    {
+      "day": 9,
+      "folder": "Day-09",
+      "date": "2026-01-09",
+      "topic": "Daily Use Case: Smart Home HVAC & Inverter Air Conditioner",
+      "files": [
+        "Day-09/README.md",
+        "Day-09/metadata.json",
+        "Day-09/hvac_rules.json",
+        "Day-09/weather_day.csv",
+        "Day-09/comfort_index.py",
+        "Day-09/hvac_controller.py"
+      ]
+    },
+    {
+      "day": 10,
+      "folder": "Day-10",
+      "date": "2026-01-10",
+      "topic": "Daily Use Case: Digital Camera Autofocus & Image Stabilization",
+      "files": [
+        "Day-10/README.md",
+        "Day-10/metadata.json",
+        "Day-10/autofocus_rules.json",
+        "Day-10/gyro_samples.csv",
+        "Day-10/stabilization_rules.json",
+        "Day-10/autofocus.py",
+        "Day-10/image_stabilization.py"
+      ]
+    },
+    {
+      "day": 11,
+      "folder": "Day-11",
+      "date": "2026-01-11",
+      "topic": "Daily Use Case: Intelligent Urban Traffic Signal & ABS Braking",
+      "files": [
+        "Day-11/README.md",
+        "Day-11/metadata.json",
+        "Day-11/abs_rules.json",
+        "Day-11/traffic_counts.csv",
+        "Day-11/traffic_rules.json",
+        "Day-11/abs_braking.py",
+        "Day-11/traffic_signal.py"
+      ]
+    },
+    {
+      "day": 12,
+      "folder": "Day-12",
+      "date": "2026-01-12",
+      "topic": "Biological vs. Artificial Neurons & Activation Dynamics",
+      "files": [
+        "Day-12/README.md",
+        "Day-12/metadata.json",
+        "Day-12/linear_separability.py",
+        "Day-12/neurons.py"
+      ]
+    },
+    {
+      "day": 13,
+      "folder": "Day-13",
+      "date": "2026-01-13",
+      "topic": "Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch",
+      "files": [
+        "Day-13/README.md",
+        "Day-13/metadata.json",
+        "Day-13/moons.csv",
+        "Day-13/mlp.py",
+        "Day-13/train_decision_boundary.py"
+      ]
+    },
+    {
+      "day": 14,
+      "folder": "Day-14",
+      "date": "2026-01-14",
+      "topic": "Radial Basis Function Networks (RBFN) & Universal Approximation",
+      "files": [
+        "Day-14/README.md",
+        "Day-14/metadata.json",
+        "Day-14/hourly_load.csv",
+        "Day-14/load_forecasting.py",
+        "Day-14/rbfn.py"
+      ]
+    },
+    {
+      "day": 15,
+      "folder": "Day-15",
+      "date": "2026-01-15",
+      "topic": "Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology",
+      "files": [
+        "Day-15/README.md",
+        "Day-15/metadata.json",
+        "Day-15/customers.csv",
+        "Day-15/customer_segmentation.py",
+        "Day-15/som.py"
+      ]
+    },
+    {
+      "day": 16,
+      "folder": "Day-16",
+      "date": "2026-01-16",
+      "topic": "Hopfield Networks & Associative Content-Addressable Memory",
+      "files": [
+        "Day-16/README.md",
+        "Day-16/metadata.json",
+        "Day-16/digit_bitmaps.json",
+        "Day-16/digit_restoration.py",
+        "Day-16/hopfield.py"
+      ]
+    },
+    {
+      "day": 17,
+      "folder": "Day-17",
+      "date": "2026-01-17",
+      "topic": "Bidirectional Associative Memory (BAM) & ART1 Clustering",
+      "files": [
+        "Day-17/README.md",
+        "Day-17/metadata.json",
+        "Day-17/grocery_baskets.csv",
+        "Day-17/art1.py",
+        "Day-17/bam.py"
+      ]
+    },
+    {
+      "day": 18,
+      "folder": "Day-18",
+      "date": "2026-01-18",
+      "topic": "Genetic Algorithms (GA) - Foundations & Encodings",
+      "files": [
+        "Day-18/README.md",
+        "Day-18/metadata.json",
+        "Day-18/chromosome_encodings.py",
+        "Day-18/selection.py",
+        "Day-18/selection_benchmark.py"
+      ]
+    },
+    {
+      "day": 19,
+      "folder": "Day-19",
+      "date": "2026-01-19",
+      "topic": "GA Genetic Operators - Crossover, Mutation & Elitism",
+      "files": [
+        "softcomp_lib/ga.py",
+        "Day-19/README.md",
+        "Day-19/metadata.json",
+        "Day-19/ga_elitism_demo.py",
+        "Day-19/operators.py"
+      ]
+    },
+    {
+      "day": 20,
+      "folder": "Day-20",
+      "date": "2026-01-20",
+      "topic": "Daily Use Case: Last-Mile Delivery & TSP Route Optimization with GA",
+      "files": [
+        "Day-20/README.md",
+        "Day-20/metadata.json",
+        "Day-20/deliveries.csv",
+        "Day-20/delivery_ga.py"
+      ]
+    },
+    {
+      "day": 21,
+      "folder": "Day-21",
+      "date": "2026-01-21",
+      "topic": "Daily Use Case: Automated University Timetable & Shift Scheduling with GA",
+      "files": [
+        "Day-21/README.md",
+        "Day-21/metadata.json",
+        "Day-21/rooms.csv",
+        "Day-21/sessions.csv",
+        "Day-21/shift_scheduler.py",
+        "Day-21/timetable_ga.py"
+      ]
+    },
+    {
+      "day": 22,
+      "folder": "Day-22",
+      "date": "2026-01-22",
+      "topic": "Particle Swarm Optimization (PSO) - Collective Intelligence",
+      "files": [
+        "softcomp_lib/pso.py",
+        "Day-22/README.md",
+        "Day-22/metadata.json",
+        "Day-22/benchmarks.py",
+        "Day-22/pso.py",
+        "Day-22/pso_demo.py"
+      ]
+    },
+    {
+      "day": 23,
+      "folder": "Day-23",
+      "date": "2026-01-23",
+      "topic": "Ant Colony Optimization (ACO) & Simulated Annealing (SA)",
+      "files": [
+        "Day-23/README.md",
+        "Day-23/metadata.json",
+        "Day-23/warehouse_picks.csv",
+        "Day-23/aco_vrp.py",
+        "Day-23/dynamic_reroute.py",
+        "Day-23/simulated_annealing.py"
+      ]
+    },
+    {
+      "day": 24,
+      "folder": "Day-24",
+      "date": "2026-01-24",
+      "topic": "Differential Evolution (DE) & NSGA-II Multi-Objective Optimization",
+      "files": [
+        "Day-24/README.md",
+        "Day-24/metadata.json",
+        "Day-24/assets.csv",
+        "Day-24/correlation.csv",
+        "Day-24/differential_evolution.py",
+        "Day-24/nsga2.py",
+        "Day-24/portfolio_optimization.py"
+      ]
+    },
+    {
+      "day": 25,
+      "folder": "Day-25",
+      "date": "2026-01-25",
+      "topic": "ANFIS - Adaptive Neuro-Fuzzy Inference Systems",
+      "files": [
+        "softcomp_lib/anfis.py",
+        "Day-25/README.md",
+        "Day-25/metadata.json",
+        "Day-25/solar_samples.csv",
+        "Day-25/anfis.py",
+        "Day-25/solar_forecast_demo.py"
+      ]
+    },
+    {
+      "day": 26,
+      "folder": "Day-26",
+      "date": "2026-01-26",
+      "topic": "Neuro-Genetic & Fuzzy-Genetic Hybrid Systems",
+      "files": [
+        "Day-26/README.md",
+        "Day-26/metadata.json",
+        "Day-26/fuzzy_rule_pruning.py",
+        "Day-26/neuro_genetic.py"
+      ]
+    },
+    {
+      "day": 27,
+      "folder": "Day-27",
+      "date": "2026-01-27",
+      "topic": "Rough Set Theory - Pawlak Approximations & Attribute Reduction",
+      "files": [
+        "Day-27/README.md",
+        "Day-27/metadata.json",
+        "Day-27/patients_decision_table.csv",
+        "Day-27/feature_selection.py",
+        "Day-27/rough_sets.py"
+      ]
+    },
+    {
+      "day": 28,
+      "folder": "Day-28",
+      "date": "2026-01-28",
+      "topic": "Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief",
+      "files": [
+        "Day-28/README.md",
+        "Day-28/metadata.json",
+        "Day-28/bayesian_belief.py",
+        "Day-28/dempster_shafer.py",
+        "Day-28/sensor_fusion.py"
+      ]
+    },
+    {
+      "day": 29,
+      "folder": "Day-29",
+      "date": "2026-01-29",
+      "topic": "Daily Use Case: Personalized Diet, Fitness & Calorie Recommendation Engine",
+      "files": [
+        "Day-29/README.md",
+        "Day-29/metadata.json",
+        "Day-29/calorie_rules.json",
+        "Day-29/foods.csv",
+        "Day-29/user_profiles.json",
+        "Day-29/evolutionary_meal_planner.py",
+        "Day-29/fuzzy_calorie_target.py"
+      ]
+    },
+    {
+      "day": 30,
+      "folder": "Day-30",
+      "date": "2026-01-30",
+      "topic": "Daily Use Case: Fuzzy-Neural Credit Scoring & Fraud Detection System",
+      "files": [
+        "Day-30/README.md",
+        "Day-30/metadata.json",
+        "Day-30/credit_risk_rules.json",
+        "Day-30/fraud_rules.json",
+        "Day-30/loan_applications.csv",
+        "Day-30/transactions.csv",
+        "Day-30/credit_scoring.py",
+        "Day-30/fraud_detection.py",
+        "Day-30/nn_scorer.py"
+      ]
+    },
+    {
+      "day": 31,
+      "folder": "Day-31",
+      "date": "2026-01-31",
+      "topic": "End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller",
+      "files": [
+        "Day-31/README.md",
+        "Day-31/metadata.json",
+        "Day-31/campus_comfort_rules.json",
+        "Day-31/campus_day.csv",
+        "Day-31/campus_history.csv",
+        "Day-31/anfis_forecaster.py",
+        "Day-31/campus_main.py",
+        "Day-31/comfort_controller.py",
+        "Day-31/pso_dispatch.py"
+      ]
+    }
+  ]
+}
