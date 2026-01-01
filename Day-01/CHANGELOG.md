@@ -5,3 +5,4 @@
 - 2026-01-01 22:05:58 - Add worked examples and everyday use cases for Hard Computing vs. Soft Computing Paradigms (follow-up 3)
 - 2026-01-01 22:17:30 - Refine numerical stability in hard_vs_soft.py (follow-up 4)
 - 2026-01-01 22:21:05 - Add benchmark and visualization hooks for Hard Computing vs. Soft Computing Paradigms (follow-up 5)
+- 2026-01-01 10:21:54 - Add edge-case handling and input validation to hard_vs_soft.py
