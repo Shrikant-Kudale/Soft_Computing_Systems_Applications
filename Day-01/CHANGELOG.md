@@ -8,3 +8,4 @@
 - 2026-01-01 10:21:54 - Add edge-case handling and input validation to hard_vs_soft.py
 - 2026-01-01 10:36:49 - Add benchmark and visualization hooks for Hard Computing vs. Soft Computing Paradigms
 - 2026-01-01 10:55:03 - Refine numerical stability in hard_vs_soft.py
+- 2026-01-01 11:20:49 - Add Hard Computing vs. Soft Computing Paradigms overview and learning objectives
