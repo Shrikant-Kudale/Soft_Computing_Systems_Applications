@@ -4,3 +4,4 @@
 - 2026-01-01 20:47:39 - Tidy README formatting and add references for Hard Computing vs. Soft Computing Paradigms (follow-up 2)
 - 2026-01-01 22:05:58 - Add worked examples and everyday use cases for Hard Computing vs. Soft Computing Paradigms (follow-up 3)
 - 2026-01-01 22:17:30 - Refine numerical stability in hard_vs_soft.py (follow-up 4)
+- 2026-01-01 22:21:05 - Add benchmark and visualization hooks for Hard Computing vs. Soft Computing Paradigms (follow-up 5)
