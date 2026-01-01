@@ -12,3 +12,4 @@
 - 2026-01-01 11:46:58 - Add demo walkthrough script output notes for Hard Computing vs. Soft Computing Paradigms
 - 2026-01-01 13:14:39 - Document mathematical formulation for Hard Computing vs. Soft Computing Paradigms
 - 2026-01-01 13:14:42 - Update algorithm walkthrough steps for Hard Computing vs. Soft Computing Paradigms
+- 2026-01-01 14:56:32 - Tidy README formatting and add references for Hard Computing vs. Soft Computing Paradigms
