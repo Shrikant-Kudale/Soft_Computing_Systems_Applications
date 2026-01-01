@@ -16,3 +16,4 @@
 - 2026-01-01 17:13:04 - Improve inline comments and docstrings in hard_vs_soft.py
 - 2026-01-01 18:34:07 - Add sample dataset and configuration for Hard Computing vs. Soft Computing Paradigms
 - 2026-01-01 18:43:19 - Implement core routines for Hard Computing vs. Soft Computing Paradigms in hard_vs_soft.py
+- 2026-01-01 18:48:01 - Add worked examples and everyday use cases for Hard Computing vs. Soft Computing Paradigms
