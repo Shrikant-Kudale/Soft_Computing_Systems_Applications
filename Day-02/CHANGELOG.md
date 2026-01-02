@@ -4,3 +4,4 @@
 - 2026-01-02 11:01:43 - Add demo walkthrough script output notes for Crisp Sets vs. Fuzzy Sets & Membership Functions
 - 2026-01-02 11:09:29 - Implement core routines for Crisp Sets vs. Fuzzy Sets & Membership Functions in membership_functions.py
 - 2026-01-02 15:58:49 - Add edge-case handling and input validation to membership_functions.py
+- 2026-01-02 15:58:50 - Add worked examples and everyday use cases for Crisp Sets vs. Fuzzy Sets & Membership Functions
