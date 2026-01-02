@@ -15,3 +15,4 @@
 - 2026-01-02 10:49:58 - Add edge-case handling and input validation to membership_functions.py
 - 2026-01-02 12:15:28 - Add Crisp Sets vs. Fuzzy Sets & Membership Functions overview and learning objectives
 - 2026-01-02 13:17:53 - Update algorithm walkthrough steps for Crisp Sets vs. Fuzzy Sets & Membership Functions
+- 2026-01-02 14:04:58 - Add sample dataset and configuration for Crisp Sets vs. Fuzzy Sets & Membership Functions
