@@ -13,3 +13,4 @@
 - 2026-01-02 21:51:08 - Add worked examples and everyday use cases for Crisp Sets vs. Fuzzy Sets & Membership Functions (follow-up 4)
 - 2026-01-02 09:51:30 - Refine numerical stability in membership_functions.py
 - 2026-01-02 10:49:58 - Add edge-case handling and input validation to membership_functions.py
+- 2026-01-02 12:15:28 - Add Crisp Sets vs. Fuzzy Sets & Membership Functions overview and learning objectives
