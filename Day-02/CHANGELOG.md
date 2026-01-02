@@ -2,3 +2,4 @@
 
 - 2026-01-02 10:44:45 - Document mathematical formulation for Crisp Sets vs. Fuzzy Sets & Membership Functions
 - 2026-01-02 11:01:43 - Add demo walkthrough script output notes for Crisp Sets vs. Fuzzy Sets & Membership Functions
+- 2026-01-02 11:09:29 - Implement core routines for Crisp Sets vs. Fuzzy Sets & Membership Functions in membership_functions.py
