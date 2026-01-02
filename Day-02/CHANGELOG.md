@@ -16,3 +16,4 @@
 - 2026-01-02 12:15:28 - Add Crisp Sets vs. Fuzzy Sets & Membership Functions overview and learning objectives
 - 2026-01-02 13:17:53 - Update algorithm walkthrough steps for Crisp Sets vs. Fuzzy Sets & Membership Functions
 - 2026-01-02 14:04:58 - Add sample dataset and configuration for Crisp Sets vs. Fuzzy Sets & Membership Functions
+- 2026-01-02 17:12:58 - Improve inline comments and docstrings in membership_functions.py
