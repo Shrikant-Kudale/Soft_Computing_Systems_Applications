@@ -18,3 +18,4 @@
 - 2026-01-02 14:04:58 - Add sample dataset and configuration for Crisp Sets vs. Fuzzy Sets & Membership Functions
 - 2026-01-02 17:12:58 - Improve inline comments and docstrings in membership_functions.py
 - 2026-01-02 17:52:47 - Tidy README formatting and add references for Crisp Sets vs. Fuzzy Sets & Membership Functions
+- 2026-01-02 18:27:27 - Add worked examples and everyday use cases for Crisp Sets vs. Fuzzy Sets & Membership Functions
