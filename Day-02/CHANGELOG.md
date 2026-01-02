@@ -23,3 +23,4 @@
 - 2026-01-02 20:19:09 - Document mathematical formulation for Crisp Sets vs. Fuzzy Sets & Membership Functions
 - 2026-01-02 20:29:52 - Add benchmark and visualization hooks for Crisp Sets vs. Fuzzy Sets & Membership Functions
 - 2026-01-02 21:11:28 - Implement core routines for Crisp Sets vs. Fuzzy Sets & Membership Functions in membership_functions.py
+- 2026-01-02 22:38:01 - Document mathematical formulation for Crisp Sets vs. Fuzzy Sets & Membership Functions (follow-up 2)
