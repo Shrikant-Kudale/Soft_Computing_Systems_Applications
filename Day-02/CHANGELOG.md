@@ -1,0 +1,3 @@
+# Day-02 changelog
+
+- 2026-01-02 10:44:45 - Document mathematical formulation for Crisp Sets vs. Fuzzy Sets & Membership Functions
