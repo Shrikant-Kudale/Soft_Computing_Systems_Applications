@@ -8,3 +8,4 @@
 - 2026-01-03 20:26:09 - Update algorithm walkthrough steps for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
 - 2026-01-03 20:31:33 - Implement core routines for Fuzzy Set Operations, T-Norms, S-Norms & Hedges in fuzzy_operations.py
 - 2026-01-03 20:35:42 - Improve inline comments and docstrings in fuzzy_operations.py (follow-up 2)
+- 2026-01-03 20:51:53 - Document mathematical formulation for Fuzzy Set Operations, T-Norms, S-Norms & Hedges (follow-up 3)
