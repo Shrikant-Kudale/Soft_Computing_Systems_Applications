@@ -18,3 +18,4 @@
 - 2026-01-03 12:51:12 - Add Fuzzy Set Operations, T-Norms, S-Norms & Hedges overview and learning objectives
 - 2026-01-03 13:14:06 - Add benchmark and visualization hooks for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
 - 2026-01-03 13:20:56 - Add edge-case handling and input validation to fuzzy_operations.py
+- 2026-01-03 13:47:29 - Improve inline comments and docstrings in fuzzy_operations.py
