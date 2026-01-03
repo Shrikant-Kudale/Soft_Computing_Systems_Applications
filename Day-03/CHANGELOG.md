@@ -23,3 +23,4 @@
 - 2026-01-03 15:36:52 - Tidy README formatting and add references for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
 - 2026-01-03 15:41:10 - Add worked examples and everyday use cases for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
 - 2026-01-03 16:55:49 - Add sample dataset and configuration for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
+- 2026-01-03 19:45:18 - Add worked examples and everyday use cases for Fuzzy Set Operations, T-Norms, S-Norms & Hedges (follow-up 2)
