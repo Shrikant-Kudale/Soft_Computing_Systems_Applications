@@ -5,3 +5,4 @@
 - 2026-01-03 16:20:27 - Refine numerical stability in fuzzy_operations.py
 - 2026-01-03 17:01:17 - Add sample dataset and configuration for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
 - 2026-01-03 19:53:29 - Add worked examples and everyday use cases for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
+- 2026-01-03 20:26:09 - Update algorithm walkthrough steps for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
