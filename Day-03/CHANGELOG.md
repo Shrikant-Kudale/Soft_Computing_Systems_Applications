@@ -10,3 +10,4 @@
 - 2026-01-03 20:35:42 - Improve inline comments and docstrings in fuzzy_operations.py (follow-up 2)
 - 2026-01-03 20:51:53 - Document mathematical formulation for Fuzzy Set Operations, T-Norms, S-Norms & Hedges (follow-up 3)
 - 2026-01-03 21:09:18 - Add edge-case handling and input validation to fuzzy_operations.py (follow-up 4)
+- 2026-01-03 21:56:41 - Add demo walkthrough script output notes for Fuzzy Set Operations, T-Norms, S-Norms & Hedges (follow-up 5)
