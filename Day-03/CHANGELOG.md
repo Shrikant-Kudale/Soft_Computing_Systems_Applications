@@ -20,3 +20,4 @@
 - 2026-01-03 13:20:56 - Add edge-case handling and input validation to fuzzy_operations.py
 - 2026-01-03 13:47:29 - Improve inline comments and docstrings in fuzzy_operations.py
 - 2026-01-03 14:16:06 - Implement core routines for Fuzzy Set Operations, T-Norms, S-Norms & Hedges in fuzzy_operations.py
+- 2026-01-03 15:36:52 - Tidy README formatting and add references for Fuzzy Set Operations, T-Norms, S-Norms & Hedges
