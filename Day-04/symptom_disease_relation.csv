@@ -1,0 +1,9 @@
+symptom,flu,migraine,cold,strep,covid
+fever,0.9,0.0,0.3,0.4,0.7
+cough,0.7,0.0,0.6,0.1,0.8
+fatigue,0.6,0.2,0.3,0.2,0.7
+headache,0.5,0.8,0.2,0.3,0.4
+nausea,0.2,0.6,0.0,0.1,0.2
+light_sensitivity,0.0,0.9,0.0,0.0,0.0
+sore_throat,0.3,0.0,0.6,0.9,0.3
+runny_nose,0.2,0.0,0.9,0.1,0.4
