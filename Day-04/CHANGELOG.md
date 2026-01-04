@@ -15,3 +15,4 @@
 - 2026-01-04 10:16:24 - Add benchmark and visualization hooks for Fuzzy Relations, Cartesian Products & Max-Min Composition
 - 2026-01-04 10:55:35 - Tidy README formatting and add references for Fuzzy Relations, Cartesian Products & Max-Min Composition
 - 2026-01-04 11:29:46 - Add worked examples and everyday use cases for Fuzzy Relations, Cartesian Products & Max-Min Composition
+- 2026-01-04 11:38:50 - Refine numerical stability in fuzzy_relations.py
