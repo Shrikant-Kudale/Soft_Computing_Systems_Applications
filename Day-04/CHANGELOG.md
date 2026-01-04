@@ -18,3 +18,4 @@
 - 2026-01-04 11:38:50 - Refine numerical stability in fuzzy_relations.py
 - 2026-01-04 11:59:14 - Improve inline comments and docstrings in fuzzy_relations.py
 - 2026-01-04 12:06:15 - Add edge-case handling and input validation to fuzzy_relations.py
+- 2026-01-04 12:12:17 - Add Fuzzy Relations, Cartesian Products & Max-Min Composition overview and learning objectives
