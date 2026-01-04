@@ -13,3 +13,4 @@
 - 2026-01-04 22:15:02 - Add edge-case handling and input validation to fuzzy_relations.py (follow-up 5)
 - 2026-01-04 09:18:59 - Add demo walkthrough script output notes for Fuzzy Relations, Cartesian Products & Max-Min Composition
 - 2026-01-04 10:16:24 - Add benchmark and visualization hooks for Fuzzy Relations, Cartesian Products & Max-Min Composition
+- 2026-01-04 10:55:35 - Tidy README formatting and add references for Fuzzy Relations, Cartesian Products & Max-Min Composition
