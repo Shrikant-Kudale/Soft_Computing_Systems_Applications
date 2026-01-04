@@ -1,3 +1,4 @@
 # Day-04 changelog
 
 - 2026-01-04 14:06:32 - Add worked examples and everyday use cases for Fuzzy Relations, Cartesian Products & Max-Min Composition
+- 2026-01-04 14:46:10 - Add sample dataset and configuration for Fuzzy Relations, Cartesian Products & Max-Min Composition
