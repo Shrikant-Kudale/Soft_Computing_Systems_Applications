@@ -22,3 +22,4 @@
 - 2026-01-04 15:03:19 - Implement core routines for Fuzzy Relations, Cartesian Products & Max-Min Composition in fuzzy_relations.py
 - 2026-01-04 15:48:26 - Add sample dataset and configuration for Fuzzy Relations, Cartesian Products & Max-Min Composition
 - 2026-01-04 16:03:49 - Document mathematical formulation for Fuzzy Relations, Cartesian Products & Max-Min Composition
+- 2026-01-04 16:03:56 - Update algorithm walkthrough steps for Fuzzy Relations, Cartesian Products & Max-Min Composition
