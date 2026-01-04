@@ -26,3 +26,4 @@
 - 2026-01-04 16:05:44 - Add demo walkthrough script output notes for Fuzzy Relations, Cartesian Products & Max-Min Composition (follow-up 2)
 - 2026-01-04 16:25:47 - Add demo walkthrough script output notes for Fuzzy Relations, Cartesian Products & Max-Min Composition (follow-up 3)
 - 2026-01-04 18:57:09 - Document mathematical formulation for Fuzzy Relations, Cartesian Products & Max-Min Composition (follow-up 4)
+- 2026-01-04 19:09:11 - Add sample dataset and configuration for Fuzzy Relations, Cartesian Products & Max-Min Composition (follow-up 5)
