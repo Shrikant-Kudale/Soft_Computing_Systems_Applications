@@ -25,3 +25,4 @@
 - 2026-01-05 17:26:21 - Add worked examples and everyday use cases for Fuzzification & Defuzzification Techniques
 - 2026-01-05 17:32:38 - Improve inline comments and docstrings in defuzzification.py (follow-up 2)
 - 2026-01-05 17:57:14 - Add worked examples and everyday use cases for Fuzzification & Defuzzification Techniques (follow-up 3)
+- 2026-01-05 19:23:53 - Add demo walkthrough script output notes for Fuzzification & Defuzzification Techniques (follow-up 4)
