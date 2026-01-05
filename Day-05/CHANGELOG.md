@@ -1,3 +1,4 @@
 # Day-05 changelog
 
 - 2026-01-05 15:16:48 - Document mathematical formulation for Fuzzification & Defuzzification Techniques
+- 2026-01-05 15:22:24 - Tidy README formatting and add references for Fuzzification & Defuzzification Techniques
