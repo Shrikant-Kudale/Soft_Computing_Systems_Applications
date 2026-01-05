@@ -6,3 +6,4 @@
 - 2026-01-05 16:31:00 - Add demo walkthrough script output notes for Fuzzification & Defuzzification Techniques
 - 2026-01-05 17:11:18 - Add worked examples and everyday use cases for Fuzzification & Defuzzification Techniques
 - 2026-01-05 19:20:17 - Add benchmark and visualization hooks for Fuzzification & Defuzzification Techniques
+- 2026-01-05 19:34:19 - Update algorithm walkthrough steps for Fuzzification & Defuzzification Techniques
