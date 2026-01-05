@@ -8,3 +8,4 @@
 - 2026-01-05 19:20:17 - Add benchmark and visualization hooks for Fuzzification & Defuzzification Techniques
 - 2026-01-05 19:34:19 - Update algorithm walkthrough steps for Fuzzification & Defuzzification Techniques
 - 2026-01-05 20:01:21 - Add sample dataset and configuration for Fuzzification & Defuzzification Techniques
+- 2026-01-05 20:38:48 - Tidy README formatting and add references for Fuzzification & Defuzzification Techniques (follow-up 2)
