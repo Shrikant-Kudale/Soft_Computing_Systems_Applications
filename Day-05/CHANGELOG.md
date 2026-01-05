@@ -12,3 +12,4 @@
 - 2026-01-05 20:42:17 - Add Fuzzification & Defuzzification Techniques overview and learning objectives (follow-up 3)
 - 2026-01-05 21:38:58 - Add edge-case handling and input validation to defuzzification.py (follow-up 4)
 - 2026-01-05 09:19:09 - Improve inline comments and docstrings in defuzzification.py
+- 2026-01-05 10:15:23 - Tidy README formatting and add references for Fuzzification & Defuzzification Techniques
