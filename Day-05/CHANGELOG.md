@@ -14,3 +14,4 @@
 - 2026-01-05 09:19:09 - Improve inline comments and docstrings in defuzzification.py
 - 2026-01-05 10:15:23 - Tidy README formatting and add references for Fuzzification & Defuzzification Techniques
 - 2026-01-05 10:28:07 - Update algorithm walkthrough steps for Fuzzification & Defuzzification Techniques
+- 2026-01-05 11:25:12 - Document mathematical formulation for Fuzzification & Defuzzification Techniques
