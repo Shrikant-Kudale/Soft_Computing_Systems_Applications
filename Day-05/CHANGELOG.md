@@ -27,3 +27,4 @@
 - 2026-01-05 17:57:14 - Add worked examples and everyday use cases for Fuzzification & Defuzzification Techniques (follow-up 3)
 - 2026-01-05 19:23:53 - Add demo walkthrough script output notes for Fuzzification & Defuzzification Techniques (follow-up 4)
 - 2026-01-05 20:58:58 - Document mathematical formulation for Fuzzification & Defuzzification Techniques (follow-up 5)
+- 2026-01-05 22:21:38 - Add demo walkthrough script output notes for Fuzzification & Defuzzification Techniques (follow-up 6)
