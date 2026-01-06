@@ -21,3 +21,4 @@
 - 2026-01-06 13:26:31 - Tidy README formatting and add references for Mamdani Fuzzy Inference System (FIS) Engine
 - 2026-01-06 15:27:48 - Add Mamdani Fuzzy Inference System (FIS) Engine overview and learning objectives
 - 2026-01-06 16:20:34 - Add sample dataset and configuration for Mamdani Fuzzy Inference System (FIS) Engine
+- 2026-01-06 18:10:52 - Update algorithm walkthrough steps for Mamdani Fuzzy Inference System (FIS) Engine
