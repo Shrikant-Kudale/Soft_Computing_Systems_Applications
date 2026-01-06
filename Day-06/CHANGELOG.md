@@ -17,3 +17,4 @@
 - 2026-01-06 10:11:26 - Add edge-case handling and input validation to mamdani_engine.py
 - 2026-01-06 11:49:38 - Implement core routines for Mamdani Fuzzy Inference System (FIS) Engine in mamdani_engine.py
 - 2026-01-06 11:56:58 - Document mathematical formulation for Mamdani Fuzzy Inference System (FIS) Engine
+- 2026-01-06 12:39:26 - Refine numerical stability in mamdani_engine.py
