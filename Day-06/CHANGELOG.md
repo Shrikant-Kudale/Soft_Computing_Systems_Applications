@@ -1,3 +1,4 @@
 # Day-06 changelog
 
 - 2026-01-06 13:45:13 - Refine numerical stability in mamdani_engine.py
+- 2026-01-06 14:49:21 - Add demo walkthrough script output notes for Mamdani Fuzzy Inference System (FIS) Engine
