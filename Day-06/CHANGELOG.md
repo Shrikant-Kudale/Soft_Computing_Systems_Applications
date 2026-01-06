@@ -8,3 +8,4 @@
 - 2026-01-06 17:40:23 - Implement core routines for Mamdani Fuzzy Inference System (FIS) Engine in mamdani_engine.py
 - 2026-01-06 18:05:45 - Refine numerical stability in mamdani_engine.py (follow-up 2)
 - 2026-01-06 19:52:47 - Add sample dataset and configuration for Mamdani Fuzzy Inference System (FIS) Engine (follow-up 3)
+- 2026-01-06 20:40:25 - Improve inline comments and docstrings in mamdani_engine.py (follow-up 4)
