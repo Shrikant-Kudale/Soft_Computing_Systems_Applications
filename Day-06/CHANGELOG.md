@@ -11,3 +11,4 @@
 - 2026-01-06 20:40:25 - Improve inline comments and docstrings in mamdani_engine.py (follow-up 4)
 - 2026-01-06 22:25:03 - Tidy README formatting and add references for Mamdani Fuzzy Inference System (FIS) Engine (follow-up 5)
 - 2026-01-06 22:40:34 - Add benchmark and visualization hooks for Mamdani Fuzzy Inference System (FIS) Engine (follow-up 6)
+- 2026-01-06 09:25:24 - Add benchmark and visualization hooks for Mamdani Fuzzy Inference System (FIS) Engine
