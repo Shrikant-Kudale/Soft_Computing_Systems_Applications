@@ -20,3 +20,4 @@
 - 2026-01-06 12:39:26 - Refine numerical stability in mamdani_engine.py
 - 2026-01-06 13:26:31 - Tidy README formatting and add references for Mamdani Fuzzy Inference System (FIS) Engine
 - 2026-01-06 15:27:48 - Add Mamdani Fuzzy Inference System (FIS) Engine overview and learning objectives
+- 2026-01-06 16:20:34 - Add sample dataset and configuration for Mamdani Fuzzy Inference System (FIS) Engine
