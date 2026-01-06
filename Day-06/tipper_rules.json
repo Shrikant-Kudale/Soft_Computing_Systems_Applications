@@ -1,0 +1,111 @@
+{
+  "inputs": {
+    "service": {
+      "universe": [
+        0,
+        10,
+        201
+      ],
+      "terms": {
+        "poor": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "good": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            10.0
+          ]
+        ],
+        "excellent": [
+          "tri",
+          [
+            5.0,
+            10.0,
+            10.0
+          ]
+        ]
+      }
+    },
+    "food": {
+      "universe": [
+        0,
+        10,
+        201
+      ],
+      "terms": {
+        "bad": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "okay": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            10.0
+          ]
+        ],
+        "great": [
+          "tri",
+          [
+            5.0,
+            10.0,
+            10.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "tip": {
+      "universe": [
+        0,
+        25,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            12.5
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            12.5,
+            25.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            12.5,
+            25.0,
+            25.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "service=poor or food=bad -> tip=low",
+    "service=good -> tip=medium",
+    "service=excellent or food=great -> tip=high"
+  ],
+  "defuzz": "centroid"
+}
