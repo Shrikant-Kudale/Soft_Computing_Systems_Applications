@@ -25,3 +25,4 @@
 - 2026-01-06 18:15:33 - Add worked examples and everyday use cases for Mamdani Fuzzy Inference System (FIS) Engine
 - 2026-01-06 20:30:08 - Add worked examples and everyday use cases for Mamdani Fuzzy Inference System (FIS) Engine (follow-up 2)
 - 2026-01-06 20:58:25 - Add edge-case handling and input validation to mamdani_engine.py (follow-up 3)
+- 2026-01-06 21:56:40 - Refine numerical stability in mamdani_engine.py (follow-up 4)
