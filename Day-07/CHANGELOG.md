@@ -19,3 +19,4 @@
 - 2026-01-07 11:39:48 - Refine numerical stability in compare_mamdani_sugeno.py
 - 2026-01-07 11:47:19 - Add worked examples and everyday use cases for Takagi-Sugeno-Kang (TSK) Fuzzy Models
 - 2026-01-07 12:53:37 - Add sample dataset and configuration for Takagi-Sugeno-Kang (TSK) Fuzzy Models
+- 2026-01-07 13:19:16 - Improve inline comments and docstrings in compare_mamdani_sugeno.py
