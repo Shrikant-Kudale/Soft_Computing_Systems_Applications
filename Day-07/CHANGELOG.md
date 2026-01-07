@@ -24,3 +24,4 @@
 - 2026-01-07 15:25:11 - Implement core routines for Takagi-Sugeno-Kang (TSK) Fuzzy Models in compare_mamdani_sugeno.py
 - 2026-01-07 16:21:26 - Add Takagi-Sugeno-Kang (TSK) Fuzzy Models overview and learning objectives
 - 2026-01-07 17:30:53 - Add benchmark and visualization hooks for Takagi-Sugeno-Kang (TSK) Fuzzy Models (follow-up 2)
+- 2026-01-07 18:21:35 - Update algorithm walkthrough steps for Takagi-Sugeno-Kang (TSK) Fuzzy Models (follow-up 3)
