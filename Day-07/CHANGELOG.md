@@ -9,3 +9,4 @@
 - 2026-01-07 16:18:12 - Add sample dataset and configuration for Takagi-Sugeno-Kang (TSK) Fuzzy Models
 - 2026-01-07 17:35:45 - Add edge-case handling and input validation to compare_mamdani_sugeno.py
 - 2026-01-07 17:48:59 - Implement core routines for Takagi-Sugeno-Kang (TSK) Fuzzy Models in compare_mamdani_sugeno.py (follow-up 2)
+- 2026-01-07 20:29:57 - Tidy README formatting and add references for Takagi-Sugeno-Kang (TSK) Fuzzy Models (follow-up 3)
