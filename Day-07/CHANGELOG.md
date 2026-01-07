@@ -25,3 +25,4 @@
 - 2026-01-07 16:21:26 - Add Takagi-Sugeno-Kang (TSK) Fuzzy Models overview and learning objectives
 - 2026-01-07 17:30:53 - Add benchmark and visualization hooks for Takagi-Sugeno-Kang (TSK) Fuzzy Models (follow-up 2)
 - 2026-01-07 18:21:35 - Update algorithm walkthrough steps for Takagi-Sugeno-Kang (TSK) Fuzzy Models (follow-up 3)
+- 2026-01-07 18:28:44 - Document mathematical formulation for Takagi-Sugeno-Kang (TSK) Fuzzy Models (follow-up 4)
