@@ -16,3 +16,4 @@
 - 2026-01-07 10:04:29 - Document mathematical formulation for Takagi-Sugeno-Kang (TSK) Fuzzy Models
 - 2026-01-07 11:27:09 - Add benchmark and visualization hooks for Takagi-Sugeno-Kang (TSK) Fuzzy Models
 - 2026-01-07 11:36:50 - Add edge-case handling and input validation to compare_mamdani_sugeno.py
+- 2026-01-07 11:39:48 - Refine numerical stability in compare_mamdani_sugeno.py
