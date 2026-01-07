@@ -14,3 +14,4 @@
 - 2026-01-07 09:40:54 - Update algorithm walkthrough steps for Takagi-Sugeno-Kang (TSK) Fuzzy Models
 - 2026-01-07 10:01:06 - Tidy README formatting and add references for Takagi-Sugeno-Kang (TSK) Fuzzy Models
 - 2026-01-07 10:04:29 - Document mathematical formulation for Takagi-Sugeno-Kang (TSK) Fuzzy Models
+- 2026-01-07 11:27:09 - Add benchmark and visualization hooks for Takagi-Sugeno-Kang (TSK) Fuzzy Models
