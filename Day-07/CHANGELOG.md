@@ -21,3 +21,4 @@
 - 2026-01-07 12:53:37 - Add sample dataset and configuration for Takagi-Sugeno-Kang (TSK) Fuzzy Models
 - 2026-01-07 13:19:16 - Improve inline comments and docstrings in compare_mamdani_sugeno.py
 - 2026-01-07 15:13:28 - Add demo walkthrough script output notes for Takagi-Sugeno-Kang (TSK) Fuzzy Models
+- 2026-01-07 15:25:11 - Implement core routines for Takagi-Sugeno-Kang (TSK) Fuzzy Models in compare_mamdani_sugeno.py
