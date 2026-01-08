@@ -8,3 +8,4 @@
 - 2026-01-08 17:35:44 - Add edge-case handling and input validation to washing_machine.py
 - 2026-01-08 17:55:39 - Add demo walkthrough script output notes for Fuzzy Logic Smart Washing Machine Controller
 - 2026-01-08 18:26:39 - Update algorithm walkthrough steps for Fuzzy Logic Smart Washing Machine Controller (follow-up 2)
+- 2026-01-08 18:51:46 - Document mathematical formulation for Fuzzy Logic Smart Washing Machine Controller (follow-up 3)
