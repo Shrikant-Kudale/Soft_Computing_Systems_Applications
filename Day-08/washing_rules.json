@@ -1,0 +1,218 @@
+{
+  "inputs": {
+    "dirt": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "fabric": {
+      "universe": [
+        0,
+        10,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            10.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            5.0,
+            10.0,
+            10.0
+          ]
+        ]
+      }
+    },
+    "load": {
+      "universe": [
+        0,
+        6,
+        201
+      ],
+      "terms": {
+        "light": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            3.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            3.0,
+            6.0
+          ]
+        ],
+        "heavy": [
+          "tri",
+          [
+            3.0,
+            6.0,
+            6.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "wash_time": {
+      "universe": [
+        10,
+        90,
+        201
+      ],
+      "terms": {
+        "short": [
+          "tri",
+          [
+            10.0,
+            10.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            10.0,
+            50.0,
+            90.0
+          ]
+        ],
+        "long": [
+          "tri",
+          [
+            50.0,
+            90.0,
+            90.0
+          ]
+        ]
+      }
+    },
+    "water_temp": {
+      "universe": [
+        20,
+        60,
+        201
+      ],
+      "terms": {
+        "cold": [
+          "tri",
+          [
+            20.0,
+            20.0,
+            40.0
+          ]
+        ],
+        "warm": [
+          "tri",
+          [
+            20.0,
+            40.0,
+            60.0
+          ]
+        ],
+        "hot": [
+          "tri",
+          [
+            40.0,
+            60.0,
+            60.0
+          ]
+        ]
+      }
+    },
+    "spin_rpm": {
+      "universe": [
+        400,
+        1400,
+        201
+      ],
+      "terms": {
+        "slow": [
+          "tri",
+          [
+            400.0,
+            400.0,
+            900.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            400.0,
+            900.0,
+            1400.0
+          ]
+        ],
+        "fast": [
+          "tri",
+          [
+            900.0,
+            1400.0,
+            1400.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "dirt=high and fabric=low -> wash_time=long, water_temp=hot, spin_rpm=fast",
+    "dirt=high and fabric=medium -> wash_time=long, water_temp=warm, spin_rpm=medium",
+    "dirt=high and fabric=high -> wash_time=medium, water_temp=cold, spin_rpm=slow",
+    "dirt=medium and fabric=low -> wash_time=medium, water_temp=warm, spin_rpm=fast",
+    "dirt=medium and fabric=medium -> wash_time=medium, water_temp=warm, spin_rpm=medium",
+    "dirt=medium and fabric=high -> wash_time=short, water_temp=cold, spin_rpm=slow",
+    "dirt=low and fabric=low -> wash_time=short, water_temp=cold, spin_rpm=medium",
+    "dirt=low and fabric=medium -> wash_time=short, water_temp=cold, spin_rpm=medium",
+    "dirt=low and fabric=high -> wash_time=short, water_temp=cold, spin_rpm=slow",
+    "load=heavy -> wash_time=long",
+    "load=light -> wash_time=short",
+    "load=heavy and fabric=low -> spin_rpm=fast"
+  ]
+}
