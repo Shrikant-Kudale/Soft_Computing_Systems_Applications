@@ -16,3 +16,4 @@
 - 2026-01-08 11:27:49 - Add benchmark and visualization hooks for Fuzzy Logic Smart Washing Machine Controller
 - 2026-01-08 11:36:34 - Implement core routines for Fuzzy Logic Smart Washing Machine Controller in washing_machine.py
 - 2026-01-08 11:40:10 - Add Fuzzy Logic Smart Washing Machine Controller overview and learning objectives
+- 2026-01-08 11:42:59 - Document mathematical formulation for Fuzzy Logic Smart Washing Machine Controller
