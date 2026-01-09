@@ -6,3 +6,4 @@
 - 2026-01-09 17:28:32 - Add Smart Home HVAC & Inverter Air Conditioner overview and learning objectives
 - 2026-01-09 17:46:19 - Update algorithm walkthrough steps for Smart Home HVAC & Inverter Air Conditioner
 - 2026-01-09 18:22:54 - Improve inline comments and docstrings in comfort_index.py
+- 2026-01-09 20:02:09 - Improve inline comments and docstrings in comfort_index.py (follow-up 2)
