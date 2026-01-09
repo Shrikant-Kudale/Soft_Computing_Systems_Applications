@@ -9,3 +9,4 @@
 - 2026-01-09 20:02:09 - Improve inline comments and docstrings in comfort_index.py (follow-up 2)
 - 2026-01-09 21:01:07 - Implement core routines for Smart Home HVAC & Inverter Air Conditioner in comfort_index.py (follow-up 3)
 - 2026-01-09 21:13:24 - Add worked examples and everyday use cases for Smart Home HVAC & Inverter Air Conditioner (follow-up 4)
+- 2026-01-09 09:26:51 - Tidy README formatting and add references for Smart Home HVAC & Inverter Air Conditioner
