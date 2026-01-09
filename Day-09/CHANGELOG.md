@@ -14,3 +14,4 @@
 - 2026-01-09 11:08:44 - Add sample dataset and configuration for Smart Home HVAC & Inverter Air Conditioner
 - 2026-01-09 13:42:50 - Implement core routines for Smart Home HVAC & Inverter Air Conditioner in comfort_index.py
 - 2026-01-09 14:13:14 - Add Smart Home HVAC & Inverter Air Conditioner overview and learning objectives
+- 2026-01-09 15:52:25 - Add worked examples and everyday use cases for Smart Home HVAC & Inverter Air Conditioner
