@@ -1,0 +1,215 @@
+{
+  "inputs": {
+    "temp": {
+      "universe": [
+        10,
+        40,
+        201
+      ],
+      "terms": {
+        "cold": [
+          "tri",
+          [
+            10.0,
+            10.0,
+            17.5
+          ]
+        ],
+        "cool": [
+          "tri",
+          [
+            10.0,
+            17.5,
+            25.0
+          ]
+        ],
+        "comfortable": [
+          "tri",
+          [
+            17.5,
+            25.0,
+            32.5
+          ]
+        ],
+        "warm": [
+          "tri",
+          [
+            25.0,
+            32.5,
+            40.0
+          ]
+        ],
+        "hot": [
+          "tri",
+          [
+            32.5,
+            40.0,
+            40.0
+          ]
+        ]
+      }
+    },
+    "humidity": {
+      "universe": [
+        20,
+        100,
+        201
+      ],
+      "terms": {
+        "dry": [
+          "tri",
+          [
+            20.0,
+            20.0,
+            60.0
+          ]
+        ],
+        "normal": [
+          "tri",
+          [
+            20.0,
+            60.0,
+            100.0
+          ]
+        ],
+        "humid": [
+          "tri",
+          [
+            60.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "occupancy": {
+      "universe": [
+        0,
+        10,
+        201
+      ],
+      "terms": {
+        "empty": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "some": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            10.0
+          ]
+        ],
+        "full": [
+          "tri",
+          [
+            5.0,
+            10.0,
+            10.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "compressor_rpm": {
+      "universe": [
+        0,
+        6000,
+        201
+      ],
+      "terms": {
+        "off": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            1500.0
+          ]
+        ],
+        "low": [
+          "tri",
+          [
+            0.0,
+            1500.0,
+            3000.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            1500.0,
+            3000.0,
+            4500.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            3000.0,
+            4500.0,
+            6000.0
+          ]
+        ],
+        "max": [
+          "tri",
+          [
+            4500.0,
+            6000.0,
+            6000.0
+          ]
+        ]
+      }
+    },
+    "fan_speed": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "temp=hot -> compressor_rpm=max, fan_speed=high",
+    "temp=warm and humidity=humid -> compressor_rpm=high, fan_speed=high",
+    "temp=warm and humidity=normal -> compressor_rpm=medium, fan_speed=medium",
+    "temp=warm and humidity=dry -> compressor_rpm=low, fan_speed=low",
+    "temp=warm and occupancy=full -> compressor_rpm=high",
+    "temp=comfortable and occupancy=full -> compressor_rpm=low, fan_speed=medium",
+    "temp=comfortable and occupancy=some -> compressor_rpm=low, fan_speed=low",
+    "temp=comfortable and occupancy=empty -> compressor_rpm=off, fan_speed=low",
+    "temp=cool -> compressor_rpm=off, fan_speed=low",
+    "temp=cold -> compressor_rpm=off, fan_speed=low"
+  ]
+}
