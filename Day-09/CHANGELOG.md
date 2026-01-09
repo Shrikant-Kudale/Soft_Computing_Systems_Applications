@@ -11,3 +11,4 @@
 - 2026-01-09 21:13:24 - Add worked examples and everyday use cases for Smart Home HVAC & Inverter Air Conditioner (follow-up 4)
 - 2026-01-09 09:26:51 - Tidy README formatting and add references for Smart Home HVAC & Inverter Air Conditioner
 - 2026-01-09 10:49:18 - Document mathematical formulation for Smart Home HVAC & Inverter Air Conditioner
+- 2026-01-09 11:08:44 - Add sample dataset and configuration for Smart Home HVAC & Inverter Air Conditioner
