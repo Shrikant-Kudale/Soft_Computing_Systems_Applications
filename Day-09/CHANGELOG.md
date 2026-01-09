@@ -18,3 +18,4 @@
 - 2026-01-09 15:53:13 - Add edge-case handling and input validation to comfort_index.py
 - 2026-01-09 16:04:13 - Improve inline comments and docstrings in comfort_index.py
 - 2026-01-09 17:32:47 - Add demo walkthrough script output notes for Smart Home HVAC & Inverter Air Conditioner
+- 2026-01-09 18:21:46 - Update algorithm walkthrough steps for Smart Home HVAC & Inverter Air Conditioner
