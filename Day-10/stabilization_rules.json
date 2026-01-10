@@ -1,0 +1,114 @@
+{
+  "inputs": {
+    "omega": {
+      "universe": [
+        0,
+        10,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            10.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            5.0,
+            10.0,
+            10.0
+          ]
+        ]
+      }
+    },
+    "exposure": {
+      "universe": [
+        1,
+        100,
+        201
+      ],
+      "terms": {
+        "short": [
+          "tri",
+          [
+            1.0,
+            1.0,
+            50.5
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            1.0,
+            50.5,
+            100.0
+          ]
+        ],
+        "long": [
+          "tri",
+          [
+            50.5,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "gain": {
+      "universe": [
+        0,
+        1,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            0.5
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            0.5,
+            1.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            0.5,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "omega=high -> gain=high",
+    "omega=medium and exposure=long -> gain=high",
+    "omega=medium and exposure=medium -> gain=medium",
+    "omega=medium and exposure=short -> gain=medium",
+    "omega=low and exposure=long -> gain=medium",
+    "omega=low and exposure=medium -> gain=low",
+    "omega=low and exposure=short -> gain=low"
+  ]
+}
