@@ -17,3 +17,4 @@
 - 2026-01-10 14:33:00 - Add benchmark and visualization hooks for Digital Camera Autofocus & Image Stabilization
 - 2026-01-10 15:09:55 - Add sample dataset and configuration for Digital Camera Autofocus & Image Stabilization
 - 2026-01-10 15:51:46 - Add worked examples and everyday use cases for Digital Camera Autofocus & Image Stabilization
+- 2026-01-10 17:11:42 - Document mathematical formulation for Digital Camera Autofocus & Image Stabilization
