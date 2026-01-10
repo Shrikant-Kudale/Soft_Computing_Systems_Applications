@@ -1,0 +1,3 @@
+# Day-10 changelog
+
+- 2026-01-10 12:58:51 - Update algorithm walkthrough steps for Digital Camera Autofocus & Image Stabilization
