@@ -23,3 +23,4 @@
 - 2026-01-10 18:49:12 - Refine numerical stability in autofocus.py
 - 2026-01-10 20:00:24 - Add demo walkthrough script output notes for Digital Camera Autofocus & Image Stabilization (follow-up 2)
 - 2026-01-10 20:10:49 - Document mathematical formulation for Digital Camera Autofocus & Image Stabilization (follow-up 3)
+- 2026-01-10 22:24:01 - Add worked examples and everyday use cases for Digital Camera Autofocus & Image Stabilization (follow-up 4)
