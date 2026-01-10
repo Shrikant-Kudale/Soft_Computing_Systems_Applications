@@ -1,0 +1,122 @@
+{
+  "inputs": {
+    "sharpness": {
+      "universe": [
+        0,
+        1,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            0.5
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            0.5,
+            1.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            0.5,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    },
+    "trend": {
+      "universe": [
+        -1,
+        1,
+        201
+      ],
+      "terms": {
+        "negative": [
+          "tri",
+          [
+            -1.0,
+            -1.0,
+            0.0
+          ]
+        ],
+        "flat": [
+          "tri",
+          [
+            -1.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "positive": [
+          "tri",
+          [
+            0.0,
+            1.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "lens_step": {
+      "universe": [
+        0,
+        8,
+        201
+      ],
+      "terms": {
+        "tiny": [
+          "tri",
+          [
+            0,
+            0,
+            0.8
+          ]
+        ],
+        "small": [
+          "tri",
+          [
+            0,
+            1.5,
+            3
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "large": [
+          "tri",
+          [
+            5,
+            8,
+            8
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "sharpness=low and trend=flat -> lens_step=large",
+    "sharpness=low and trend=positive -> lens_step=medium",
+    "sharpness=low and trend=negative -> lens_step=medium",
+    "sharpness=medium and trend=positive -> lens_step=medium",
+    "sharpness=medium and trend=flat -> lens_step=small",
+    "sharpness=medium and trend=negative -> lens_step=small",
+    "sharpness=high -> lens_step=tiny"
+  ]
+}
