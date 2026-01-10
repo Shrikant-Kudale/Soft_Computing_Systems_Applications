@@ -10,3 +10,4 @@
 - 2026-01-10 21:22:48 - Add Digital Camera Autofocus & Image Stabilization overview and learning objectives (follow-up 4)
 - 2026-01-10 22:19:42 - Add edge-case handling and input validation to autofocus.py (follow-up 5)
 - 2026-01-10 11:47:46 - Add edge-case handling and input validation to autofocus.py
+- 2026-01-10 12:39:44 - Tidy README formatting and add references for Digital Camera Autofocus & Image Stabilization
