@@ -1,0 +1,117 @@
+{
+  "inputs": {
+    "slip": {
+      "universe": [
+        0,
+        1,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0,
+            0,
+            0.18
+          ]
+        ],
+        "optimal": [
+          "tri",
+          [
+            0.1,
+            0.2,
+            0.32
+          ]
+        ],
+        "high": [
+          "trap",
+          [
+            0.25,
+            0.4,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "wheel_acc": {
+      "universe": [
+        -300,
+        300,
+        201
+      ],
+      "terms": {
+        "negative": [
+          "trap",
+          [
+            -300,
+            -300,
+            -60,
+            -10
+          ]
+        ],
+        "zero": [
+          "tri",
+          [
+            -40,
+            0,
+            40
+          ]
+        ],
+        "positive": [
+          "trap",
+          [
+            10,
+            60,
+            300,
+            300
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "pressure_rate": {
+      "universe": [
+        -1,
+        1,
+        201
+      ],
+      "terms": {
+        "release": [
+          "trap",
+          [
+            -1,
+            -1,
+            -0.6,
+            0
+          ]
+        ],
+        "hold": [
+          "tri",
+          [
+            -0.4,
+            0,
+            0.4
+          ]
+        ],
+        "apply": [
+          "trap",
+          [
+            0,
+            0.6,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "slip=low -> pressure_rate=apply",
+    "slip=optimal and wheel_acc=zero -> pressure_rate=hold",
+    "slip=optimal and wheel_acc=negative -> pressure_rate=release",
+    "slip=optimal and wheel_acc=positive -> pressure_rate=apply",
+    "slip=high -> pressure_rate=release"
+  ]
+}
