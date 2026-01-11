@@ -20,3 +20,4 @@
 - 2026-01-11 16:43:53 - Document mathematical formulation for Intelligent Urban Traffic Signal & ABS Braking
 - 2026-01-11 17:48:16 - Add edge-case handling and input validation to abs_braking.py
 - 2026-01-11 18:29:10 - Add sample dataset and configuration for Intelligent Urban Traffic Signal & ABS Braking
+- 2026-01-11 21:22:25 - Add demo walkthrough script output notes for Intelligent Urban Traffic Signal & ABS Braking
