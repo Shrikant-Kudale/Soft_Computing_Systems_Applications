@@ -14,3 +14,4 @@
 - 2026-01-11 11:13:35 - Add Intelligent Urban Traffic Signal & ABS Braking overview and learning objectives
 - 2026-01-11 11:33:07 - Add worked examples and everyday use cases for Intelligent Urban Traffic Signal & ABS Braking
 - 2026-01-11 12:38:34 - Refine numerical stability in abs_braking.py
+- 2026-01-11 13:46:21 - Tidy README formatting and add references for Intelligent Urban Traffic Signal & ABS Braking
