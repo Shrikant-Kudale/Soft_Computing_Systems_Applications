@@ -5,3 +5,4 @@
 - 2026-01-11 17:46:05 - Add benchmark and visualization hooks for Intelligent Urban Traffic Signal & ABS Braking
 - 2026-01-11 18:29:23 - Refine numerical stability in abs_braking.py
 - 2026-01-11 19:57:46 - Update algorithm walkthrough steps for Intelligent Urban Traffic Signal & ABS Braking
+- 2026-01-11 21:30:46 - Add demo walkthrough script output notes for Intelligent Urban Traffic Signal & ABS Braking (follow-up 2)
