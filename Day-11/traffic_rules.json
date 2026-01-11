@@ -1,0 +1,116 @@
+{
+  "inputs": {
+    "queue": {
+      "universe": [
+        0,
+        40,
+        201
+      ],
+      "terms": {
+        "short": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            20.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            20.0,
+            40.0
+          ]
+        ],
+        "long": [
+          "tri",
+          [
+            20.0,
+            40.0,
+            40.0
+          ]
+        ]
+      }
+    },
+    "arrival": {
+      "universe": [
+        0,
+        30,
+        201
+      ],
+      "terms": {
+        "light": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            15.0
+          ]
+        ],
+        "moderate": [
+          "tri",
+          [
+            0.0,
+            15.0,
+            30.0
+          ]
+        ],
+        "heavy": [
+          "tri",
+          [
+            15.0,
+            30.0,
+            30.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "green": {
+      "universe": [
+        10,
+        60,
+        201
+      ],
+      "terms": {
+        "short": [
+          "tri",
+          [
+            10.0,
+            10.0,
+            35.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            10.0,
+            35.0,
+            60.0
+          ]
+        ],
+        "long": [
+          "tri",
+          [
+            35.0,
+            60.0,
+            60.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "queue=short and arrival=light -> green=short",
+    "queue=short and arrival=moderate -> green=short",
+    "queue=short and arrival=heavy -> green=medium",
+    "queue=medium and arrival=light -> green=medium",
+    "queue=medium and arrival=moderate -> green=medium",
+    "queue=medium and arrival=heavy -> green=long",
+    "queue=long and arrival=light -> green=long",
+    "queue=long and arrival=moderate -> green=long",
+    "queue=long and arrival=heavy -> green=long"
+  ]
+}
