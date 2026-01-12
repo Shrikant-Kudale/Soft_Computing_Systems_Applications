@@ -29,3 +29,4 @@
 - 2026-01-12 20:12:01 - Add edge-case handling and input validation to linear_separability.py (follow-up 4)
 - 2026-01-12 20:43:29 - Implement core routines for Biological vs. Artificial Neurons & Activation Dynamics in linear_separability.py (follow-up 5)
 - 2026-01-12 21:15:12 - Refine numerical stability in linear_separability.py (follow-up 6)
+- 2026-01-12 21:49:43 - Tidy README formatting and add references for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 7)
