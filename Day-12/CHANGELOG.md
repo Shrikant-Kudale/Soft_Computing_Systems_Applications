@@ -23,3 +23,4 @@
 - 2026-01-12 15:15:10 - Add sample dataset and configuration for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 15:41:23 - Improve inline comments and docstrings in linear_separability.py
 - 2026-01-12 16:30:56 - Add worked examples and everyday use cases for Biological vs. Artificial Neurons & Activation Dynamics
+- 2026-01-12 16:34:34 - Tidy README formatting and add references for Biological vs. Artificial Neurons & Activation Dynamics
