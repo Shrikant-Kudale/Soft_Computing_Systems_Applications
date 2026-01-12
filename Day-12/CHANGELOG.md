@@ -16,3 +16,4 @@
 - 2026-01-12 12:38:50 - Add benchmark and visualization hooks for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 12:43:43 - Refine numerical stability in linear_separability.py
 - 2026-01-12 12:50:11 - Add Biological vs. Artificial Neurons & Activation Dynamics overview and learning objectives
+- 2026-01-12 13:38:10 - Update algorithm walkthrough steps for Biological vs. Artificial Neurons & Activation Dynamics
