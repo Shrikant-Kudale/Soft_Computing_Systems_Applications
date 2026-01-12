@@ -19,3 +19,4 @@
 - 2026-01-12 13:38:10 - Update algorithm walkthrough steps for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 14:10:45 - Implement core routines for Biological vs. Artificial Neurons & Activation Dynamics in linear_separability.py
 - 2026-01-12 14:51:38 - Add demo walkthrough script output notes for Biological vs. Artificial Neurons & Activation Dynamics
+- 2026-01-12 14:55:02 - Add edge-case handling and input validation to linear_separability.py
