@@ -26,3 +26,4 @@
 - 2026-01-12 16:34:34 - Tidy README formatting and add references for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 17:09:02 - Update algorithm walkthrough steps for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 2)
 - 2026-01-12 17:34:26 - Tidy README formatting and add references for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 3)
+- 2026-01-12 20:12:01 - Add edge-case handling and input validation to linear_separability.py (follow-up 4)
