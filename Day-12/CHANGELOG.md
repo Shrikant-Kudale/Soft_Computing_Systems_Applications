@@ -25,3 +25,4 @@
 - 2026-01-12 16:30:56 - Add worked examples and everyday use cases for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 16:34:34 - Tidy README formatting and add references for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 17:09:02 - Update algorithm walkthrough steps for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 2)
+- 2026-01-12 17:34:26 - Tidy README formatting and add references for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 3)
