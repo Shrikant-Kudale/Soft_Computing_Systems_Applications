@@ -12,3 +12,4 @@
 - 2026-01-12 20:49:41 - Document mathematical formulation for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 3)
 - 2026-01-12 21:24:09 - Document mathematical formulation for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 4)
 - 2026-01-12 22:35:08 - Update algorithm walkthrough steps for Biological vs. Artificial Neurons & Activation Dynamics (follow-up 5)
+- 2026-01-12 12:21:40 - Document mathematical formulation for Biological vs. Artificial Neurons & Activation Dynamics
