@@ -5,3 +5,4 @@
 - 2026-01-12 14:18:23 - Add demo walkthrough script output notes for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 14:49:07 - Tidy README formatting and add references for Biological vs. Artificial Neurons & Activation Dynamics
 - 2026-01-12 15:19:49 - Document mathematical formulation for Biological vs. Artificial Neurons & Activation Dynamics
+- 2026-01-12 15:48:29 - Update algorithm walkthrough steps for Biological vs. Artificial Neurons & Activation Dynamics
