@@ -6,3 +6,4 @@
 - 2026-01-13 15:34:36 - Refine numerical stability in mlp.py
 - 2026-01-13 16:04:10 - Implement core routines for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch in mlp.py
 - 2026-01-13 16:38:25 - Add sample dataset and configuration for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
+- 2026-01-13 17:04:37 - Add Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch overview and learning objectives
