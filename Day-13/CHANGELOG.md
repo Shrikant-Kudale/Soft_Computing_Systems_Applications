@@ -16,3 +16,4 @@
 - 2026-01-13 09:29:38 - Refine numerical stability in mlp.py
 - 2026-01-13 09:53:44 - Tidy README formatting and add references for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 11:38:05 - Add benchmark and visualization hooks for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
+- 2026-01-13 12:42:10 - Add worked examples and everyday use cases for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
