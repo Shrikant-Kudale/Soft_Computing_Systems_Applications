@@ -10,3 +10,4 @@
 - 2026-01-13 18:03:40 - Add benchmark and visualization hooks for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch (follow-up 2)
 - 2026-01-13 18:59:12 - Add Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch overview and learning objectives (follow-up 3)
 - 2026-01-13 20:14:06 - Add worked examples and everyday use cases for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch (follow-up 4)
+- 2026-01-13 20:21:04 - Add demo walkthrough script output notes for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch (follow-up 5)
