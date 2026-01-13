@@ -23,3 +23,4 @@
 - 2026-01-13 16:33:13 - Improve inline comments and docstrings in mlp.py
 - 2026-01-13 16:35:11 - Add sample dataset and configuration for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 17:40:18 - Update algorithm walkthrough steps for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
+- 2026-01-13 18:19:08 - Implement core routines for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch in mlp.py
