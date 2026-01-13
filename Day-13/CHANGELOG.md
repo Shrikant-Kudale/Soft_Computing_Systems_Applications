@@ -4,3 +4,4 @@
 - 2026-01-13 13:37:42 - Add demo walkthrough script output notes for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 15:02:25 - Add benchmark and visualization hooks for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 15:34:36 - Refine numerical stability in mlp.py
+- 2026-01-13 16:04:10 - Implement core routines for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch in mlp.py
