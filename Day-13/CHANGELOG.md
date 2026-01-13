@@ -18,3 +18,4 @@
 - 2026-01-13 11:38:05 - Add benchmark and visualization hooks for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 12:42:10 - Add worked examples and everyday use cases for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 15:30:22 - Add demo walkthrough script output notes for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
+- 2026-01-13 16:23:45 - Add edge-case handling and input validation to mlp.py
