@@ -21,3 +21,4 @@
 - 2026-01-13 16:23:45 - Add edge-case handling and input validation to mlp.py
 - 2026-01-13 16:26:47 - Document mathematical formulation for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 16:33:13 - Improve inline comments and docstrings in mlp.py
+- 2026-01-13 16:35:11 - Add sample dataset and configuration for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
