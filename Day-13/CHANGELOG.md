@@ -25,3 +25,4 @@
 - 2026-01-13 17:40:18 - Update algorithm walkthrough steps for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 18:19:08 - Implement core routines for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch in mlp.py
 - 2026-01-13 18:38:18 - Add demo walkthrough script output notes for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch (follow-up 2)
+- 2026-01-13 19:39:29 - Add Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch overview and learning objectives (follow-up 3)
