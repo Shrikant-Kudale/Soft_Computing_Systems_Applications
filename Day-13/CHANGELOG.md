@@ -7,3 +7,4 @@
 - 2026-01-13 16:04:10 - Implement core routines for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch in mlp.py
 - 2026-01-13 16:38:25 - Add sample dataset and configuration for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch
 - 2026-01-13 17:04:37 - Add Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch overview and learning objectives
+- 2026-01-13 18:03:40 - Add benchmark and visualization hooks for Multi-Layer Perceptrons (MLP) & Backpropagation From Scratch (follow-up 2)
