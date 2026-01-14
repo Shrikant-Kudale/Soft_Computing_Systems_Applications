@@ -14,3 +14,4 @@
 - 2026-01-14 09:50:37 - Add benchmark and visualization hooks for Radial Basis Function Networks (RBFN) & Universal Approximation
 - 2026-01-14 11:24:46 - Add Radial Basis Function Networks (RBFN) & Universal Approximation overview and learning objectives
 - 2026-01-14 12:32:32 - Tidy README formatting and add references for Radial Basis Function Networks (RBFN) & Universal Approximation
+- 2026-01-14 12:56:31 - Add demo walkthrough script output notes for Radial Basis Function Networks (RBFN) & Universal Approximation
