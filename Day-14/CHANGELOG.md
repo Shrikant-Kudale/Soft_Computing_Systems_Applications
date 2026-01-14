@@ -16,3 +16,4 @@
 - 2026-01-14 12:32:32 - Tidy README formatting and add references for Radial Basis Function Networks (RBFN) & Universal Approximation
 - 2026-01-14 12:56:31 - Add demo walkthrough script output notes for Radial Basis Function Networks (RBFN) & Universal Approximation
 - 2026-01-14 13:25:14 - Improve inline comments and docstrings in load_forecasting.py
+- 2026-01-14 16:19:28 - Add worked examples and everyday use cases for Radial Basis Function Networks (RBFN) & Universal Approximation
