@@ -11,3 +11,4 @@
 - 2026-01-15 19:24:43 - Tidy README formatting and add references for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology (follow-up 3)
 - 2026-01-15 19:38:01 - Improve inline comments and docstrings in customer_segmentation.py (follow-up 4)
 - 2026-01-15 19:58:00 - Document mathematical formulation for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology (follow-up 5)
+- 2026-01-15 10:09:50 - Add Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology overview and learning objectives
