@@ -17,3 +17,4 @@
 - 2026-01-15 11:47:15 - Implement core routines for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology in customer_segmentation.py
 - 2026-01-15 12:02:21 - Refine numerical stability in customer_segmentation.py
 - 2026-01-15 14:18:37 - Add edge-case handling and input validation to customer_segmentation.py
+- 2026-01-15 15:00:21 - Tidy README formatting and add references for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology
