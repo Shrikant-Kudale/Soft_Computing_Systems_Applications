@@ -23,3 +23,4 @@
 - 2026-01-15 15:39:32 - Add sample dataset and configuration for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology
 - 2026-01-15 15:53:29 - Add demo walkthrough script output notes for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology
 - 2026-01-15 16:33:42 - Improve inline comments and docstrings in customer_segmentation.py
+- 2026-01-15 17:01:28 - Document mathematical formulation for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology (follow-up 2)
