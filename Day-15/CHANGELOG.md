@@ -25,3 +25,4 @@
 - 2026-01-15 16:33:42 - Improve inline comments and docstrings in customer_segmentation.py
 - 2026-01-15 17:01:28 - Document mathematical formulation for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology (follow-up 2)
 - 2026-01-15 19:08:30 - Document mathematical formulation for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology (follow-up 3)
+- 2026-01-15 20:45:29 - Add demo walkthrough script output notes for Kohonen Self-Organizing Maps (SOM) - Unsupervised Topology (follow-up 4)
