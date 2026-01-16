@@ -10,3 +10,4 @@
 - 2026-01-16 18:09:06 - Refine numerical stability in digit_restoration.py (follow-up 2)
 - 2026-01-16 18:22:58 - Add edge-case handling and input validation to digit_restoration.py (follow-up 3)
 - 2026-01-16 19:04:38 - Update algorithm walkthrough steps for Hopfield Networks & Associative Content-Addressable Memory (follow-up 4)
+- 2026-01-16 19:16:17 - Document mathematical formulation for Hopfield Networks & Associative Content-Addressable Memory (follow-up 5)
