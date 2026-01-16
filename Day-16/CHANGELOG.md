@@ -17,3 +17,4 @@
 - 2026-01-16 11:27:32 - Add worked examples and everyday use cases for Hopfield Networks & Associative Content-Addressable Memory
 - 2026-01-16 11:36:38 - Add demo walkthrough script output notes for Hopfield Networks & Associative Content-Addressable Memory
 - 2026-01-16 13:48:19 - Document mathematical formulation for Hopfield Networks & Associative Content-Addressable Memory
+- 2026-01-16 14:32:17 - Update algorithm walkthrough steps for Hopfield Networks & Associative Content-Addressable Memory
