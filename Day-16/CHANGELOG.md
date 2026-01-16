@@ -15,3 +15,4 @@
 - 2026-01-16 09:22:00 - Add edge-case handling and input validation to digit_restoration.py
 - 2026-01-16 10:07:35 - Add benchmark and visualization hooks for Hopfield Networks & Associative Content-Addressable Memory
 - 2026-01-16 11:27:32 - Add worked examples and everyday use cases for Hopfield Networks & Associative Content-Addressable Memory
+- 2026-01-16 11:36:38 - Add demo walkthrough script output notes for Hopfield Networks & Associative Content-Addressable Memory
