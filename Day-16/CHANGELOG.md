@@ -6,3 +6,4 @@
 - 2026-01-16 14:07:30 - Implement core routines for Hopfield Networks & Associative Content-Addressable Memory in digit_restoration.py
 - 2026-01-16 14:40:54 - Improve inline comments and docstrings in digit_restoration.py
 - 2026-01-16 16:42:33 - Tidy README formatting and add references for Hopfield Networks & Associative Content-Addressable Memory
+- 2026-01-16 17:05:52 - Add demo walkthrough script output notes for Hopfield Networks & Associative Content-Addressable Memory
