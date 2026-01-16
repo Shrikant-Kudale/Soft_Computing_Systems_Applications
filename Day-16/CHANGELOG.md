@@ -26,3 +26,4 @@
 - 2026-01-16 19:53:24 - Tidy README formatting and add references for Hopfield Networks & Associative Content-Addressable Memory
 - 2026-01-16 20:06:19 - Add benchmark and visualization hooks for Hopfield Networks & Associative Content-Addressable Memory (follow-up 2)
 - 2026-01-16 20:26:42 - Implement core routines for Hopfield Networks & Associative Content-Addressable Memory in digit_restoration.py (follow-up 3)
+- 2026-01-16 21:30:21 - Add demo walkthrough script output notes for Hopfield Networks & Associative Content-Addressable Memory (follow-up 4)
