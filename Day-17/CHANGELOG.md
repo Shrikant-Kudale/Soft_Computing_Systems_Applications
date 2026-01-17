@@ -21,3 +21,4 @@
 - 2026-01-17 15:15:28 - Update algorithm walkthrough steps for Bidirectional Associative Memory (BAM) & ART1 Clustering
 - 2026-01-17 16:08:29 - Add demo walkthrough script output notes for Bidirectional Associative Memory (BAM) & ART1 Clustering
 - 2026-01-17 16:08:45 - Add Bidirectional Associative Memory (BAM) & ART1 Clustering overview and learning objectives
+- 2026-01-17 17:27:46 - Tidy README formatting and add references for Bidirectional Associative Memory (BAM) & ART1 Clustering
