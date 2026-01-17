@@ -19,3 +19,4 @@
 - 2026-01-17 13:18:17 - Add benchmark and visualization hooks for Bidirectional Associative Memory (BAM) & ART1 Clustering
 - 2026-01-17 13:33:38 - Refine numerical stability in art1.py
 - 2026-01-17 15:15:28 - Update algorithm walkthrough steps for Bidirectional Associative Memory (BAM) & ART1 Clustering
+- 2026-01-17 16:08:29 - Add demo walkthrough script output notes for Bidirectional Associative Memory (BAM) & ART1 Clustering
