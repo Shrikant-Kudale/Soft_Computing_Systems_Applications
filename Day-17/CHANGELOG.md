@@ -9,3 +9,4 @@
 - 2026-01-17 17:34:29 - Add edge-case handling and input validation to art1.py
 - 2026-01-17 18:14:48 - Update algorithm walkthrough steps for Bidirectional Associative Memory (BAM) & ART1 Clustering (follow-up 2)
 - 2026-01-17 20:37:18 - Update algorithm walkthrough steps for Bidirectional Associative Memory (BAM) & ART1 Clustering (follow-up 3)
+- 2026-01-17 21:40:58 - Refine numerical stability in art1.py (follow-up 4)
