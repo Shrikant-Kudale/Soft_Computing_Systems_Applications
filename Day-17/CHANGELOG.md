@@ -14,3 +14,4 @@
 - 2026-01-17 22:22:32 - Implement core routines for Bidirectional Associative Memory (BAM) & ART1 Clustering in art1.py (follow-up 6)
 - 2026-01-17 10:58:21 - Add sample dataset and configuration for Bidirectional Associative Memory (BAM) & ART1 Clustering
 - 2026-01-17 11:37:43 - Implement core routines for Bidirectional Associative Memory (BAM) & ART1 Clustering in art1.py
+- 2026-01-17 11:44:59 - Add edge-case handling and input validation to art1.py
