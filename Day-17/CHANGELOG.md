@@ -24,3 +24,4 @@
 - 2026-01-17 17:27:46 - Tidy README formatting and add references for Bidirectional Associative Memory (BAM) & ART1 Clustering
 - 2026-01-17 18:35:22 - Document mathematical formulation for Bidirectional Associative Memory (BAM) & ART1 Clustering
 - 2026-01-17 19:14:27 - Add worked examples and everyday use cases for Bidirectional Associative Memory (BAM) & ART1 Clustering
+- 2026-01-17 22:39:26 - Document mathematical formulation for Bidirectional Associative Memory (BAM) & ART1 Clustering (follow-up 2)
