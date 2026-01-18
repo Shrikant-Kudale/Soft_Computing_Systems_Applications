@@ -5,3 +5,4 @@
 - 2026-01-18 16:21:49 - Improve inline comments and docstrings in chromosome_encodings.py
 - 2026-01-18 17:20:04 - Add benchmark and visualization hooks for Genetic Algorithms (GA) - Foundations & Encodings
 - 2026-01-18 17:24:20 - Add Genetic Algorithms (GA) - Foundations & Encodings overview and learning objectives
+- 2026-01-18 18:11:40 - Update algorithm walkthrough steps for Genetic Algorithms (GA) - Foundations & Encodings
