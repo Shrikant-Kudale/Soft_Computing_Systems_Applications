@@ -2,3 +2,4 @@
 
 - 2026-01-18 15:30:22 - Implement core routines for Genetic Algorithms (GA) - Foundations & Encodings in chromosome_encodings.py
 - 2026-01-18 15:48:15 - Refine numerical stability in chromosome_encodings.py
+- 2026-01-18 16:21:49 - Improve inline comments and docstrings in chromosome_encodings.py
