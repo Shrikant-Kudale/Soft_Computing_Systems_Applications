@@ -1,0 +1,3 @@
+# Day-18 changelog
+
+- 2026-01-18 15:30:22 - Implement core routines for Genetic Algorithms (GA) - Foundations & Encodings in chromosome_encodings.py
