@@ -24,3 +24,4 @@
 - 2026-01-18 19:34:21 - Update algorithm walkthrough steps for Genetic Algorithms (GA) - Foundations & Encodings
 - 2026-01-18 20:15:13 - Add demo walkthrough script output notes for Genetic Algorithms (GA) - Foundations & Encodings
 - 2026-01-18 21:07:03 - Add Genetic Algorithms (GA) - Foundations & Encodings overview and learning objectives (follow-up 2)
+- 2026-01-18 22:20:23 - Add worked examples and everyday use cases for Genetic Algorithms (GA) - Foundations & Encodings (follow-up 3)
