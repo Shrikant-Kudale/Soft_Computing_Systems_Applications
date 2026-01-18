@@ -16,3 +16,4 @@
 - 2026-01-18 13:00:53 - Improve inline comments and docstrings in chromosome_encodings.py
 - 2026-01-18 13:51:01 - Add Genetic Algorithms (GA) - Foundations & Encodings overview and learning objectives
 - 2026-01-18 14:57:39 - Implement core routines for Genetic Algorithms (GA) - Foundations & Encodings in chromosome_encodings.py
+- 2026-01-18 15:15:30 - Tidy README formatting and add references for Genetic Algorithms (GA) - Foundations & Encodings
