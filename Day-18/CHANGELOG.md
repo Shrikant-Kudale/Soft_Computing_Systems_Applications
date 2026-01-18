@@ -11,3 +11,4 @@
 - 2026-01-18 21:11:49 - Tidy README formatting and add references for Genetic Algorithms (GA) - Foundations & Encodings (follow-up 3)
 - 2026-01-18 21:39:03 - Add edge-case handling and input validation to chromosome_encodings.py (follow-up 4)
 - 2026-01-18 22:13:33 - Add demo walkthrough script output notes for Genetic Algorithms (GA) - Foundations & Encodings (follow-up 5)
+- 2026-01-18 09:37:35 - Add worked examples and everyday use cases for Genetic Algorithms (GA) - Foundations & Encodings
