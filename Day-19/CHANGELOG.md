@@ -22,3 +22,4 @@
 - 2026-01-19 13:56:43 - Refine numerical stability in ga_elitism_demo.py
 - 2026-01-19 14:34:10 - Implement core routines for GA Genetic Operators - Crossover, Mutation & Elitism in ga_elitism_demo.py
 - 2026-01-19 16:17:11 - Document mathematical formulation for GA Genetic Operators - Crossover, Mutation & Elitism
+- 2026-01-19 17:30:11 - Update algorithm walkthrough steps for GA Genetic Operators - Crossover, Mutation & Elitism
