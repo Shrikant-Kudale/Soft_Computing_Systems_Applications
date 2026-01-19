@@ -15,3 +15,4 @@
 - 2026-01-19 09:32:23 - Improve inline comments and docstrings in ga_elitism_demo.py
 - 2026-01-19 10:16:49 - Add worked examples and everyday use cases for GA Genetic Operators - Crossover, Mutation & Elitism
 - 2026-01-19 11:14:50 - Add sample dataset and configuration for GA Genetic Operators - Crossover, Mutation & Elitism
+- 2026-01-19 12:22:41 - Add edge-case handling and input validation to ga_elitism_demo.py
