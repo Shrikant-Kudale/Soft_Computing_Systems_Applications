@@ -5,3 +5,4 @@
 - 2026-01-19 13:51:09 - Add worked examples and everyday use cases for GA Genetic Operators - Crossover, Mutation & Elitism
 - 2026-01-19 15:12:00 - Improve inline comments and docstrings in ga_elitism_demo.py
 - 2026-01-19 15:30:33 - Document mathematical formulation for GA Genetic Operators - Crossover, Mutation & Elitism
+- 2026-01-19 16:46:27 - Tidy README formatting and add references for GA Genetic Operators - Crossover, Mutation & Elitism
