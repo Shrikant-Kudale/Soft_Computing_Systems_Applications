@@ -26,3 +26,4 @@
 - 2026-01-19 18:15:42 - Tidy README formatting and add references for GA Genetic Operators - Crossover, Mutation & Elitism
 - 2026-01-19 18:52:33 - Add sample dataset and configuration for GA Genetic Operators - Crossover, Mutation & Elitism (follow-up 2)
 - 2026-01-19 20:36:49 - Add benchmark and visualization hooks for GA Genetic Operators - Crossover, Mutation & Elitism (follow-up 3)
+- 2026-01-19 22:17:13 - Add worked examples and everyday use cases for GA Genetic Operators - Crossover, Mutation & Elitism (follow-up 4)
