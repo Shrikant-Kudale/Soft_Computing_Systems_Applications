@@ -10,3 +10,4 @@
 - 2026-01-20 18:05:22 - Add benchmark and visualization hooks for Last-Mile Delivery & TSP Route Optimization with GA
 - 2026-01-20 18:42:49 - Improve inline comments and docstrings in delivery_ga.py (follow-up 2)
 - 2026-01-20 18:50:02 - Improve inline comments and docstrings in delivery_ga.py (follow-up 3)
+- 2026-01-20 18:51:43 - Add worked examples and everyday use cases for Last-Mile Delivery & TSP Route Optimization with GA (follow-up 4)
