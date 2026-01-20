@@ -19,3 +19,4 @@
 - 2026-01-20 11:53:36 - Tidy README formatting and add references for Last-Mile Delivery & TSP Route Optimization with GA
 - 2026-01-20 12:16:55 - Add demo walkthrough script output notes for Last-Mile Delivery & TSP Route Optimization with GA
 - 2026-01-20 12:36:46 - Add worked examples and everyday use cases for Last-Mile Delivery & TSP Route Optimization with GA
+- 2026-01-20 13:00:22 - Add Last-Mile Delivery & TSP Route Optimization with GA overview and learning objectives
