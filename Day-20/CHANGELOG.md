@@ -2,3 +2,4 @@
 
 - 2026-01-20 12:19:08 - Improve inline comments and docstrings in delivery_ga.py
 - 2026-01-20 12:39:54 - Tidy README formatting and add references for Last-Mile Delivery & TSP Route Optimization with GA
+- 2026-01-20 13:36:31 - Add edge-case handling and input validation to delivery_ga.py
