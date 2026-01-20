@@ -22,3 +22,4 @@
 - 2026-01-20 13:00:22 - Add Last-Mile Delivery & TSP Route Optimization with GA overview and learning objectives
 - 2026-01-20 13:59:15 - Refine numerical stability in delivery_ga.py
 - 2026-01-20 14:27:17 - Add sample dataset and configuration for Last-Mile Delivery & TSP Route Optimization with GA
+- 2026-01-20 15:17:38 - Add edge-case handling and input validation to delivery_ga.py
