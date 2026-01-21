@@ -1,0 +1,17 @@
+session_id,course,faculty,group,size
+S01,Soft Computing,Dr. Rao,CS-A,25
+S02,Soft Computing,Dr. Rao,CS-B,60
+S03,Data Structures,Dr. Iyer,CS-B,40
+S04,Data Structures,Dr. Iyer,AI-A,40
+S05,Machine Learning,Dr. Khan,AI-A,40
+S06,Machine Learning,Dr. Khan,AI-B,60
+S07,NLP,Dr. Joshi,AI-B,40
+S08,NLP,Dr. Joshi,CS-A,25
+S09,DBMS,Dr. Mehta,CS-A,25
+S10,DBMS,Dr. Mehta,CS-B,40
+S11,Networks,Dr. Rao,CS-B,40
+S12,Networks,Dr. Rao,AI-A,60
+S13,Statistics,Dr. Iyer,AI-A,25
+S14,Statistics,Dr. Iyer,AI-B,40
+S15,Compilers,Dr. Khan,AI-B,60
+S16,Compilers,Dr. Khan,CS-A,25
