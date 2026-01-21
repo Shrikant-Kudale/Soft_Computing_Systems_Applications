@@ -14,3 +14,4 @@
 - 2026-01-21 11:24:58 - Tidy README formatting and add references for Automated University Timetable & Shift Scheduling with GA
 - 2026-01-21 12:14:25 - Add worked examples and everyday use cases for Automated University Timetable & Shift Scheduling with GA
 - 2026-01-21 13:15:16 - Implement core routines for Automated University Timetable & Shift Scheduling with GA in shift_scheduler.py
+- 2026-01-21 14:18:54 - Add benchmark and visualization hooks for Automated University Timetable & Shift Scheduling with GA
