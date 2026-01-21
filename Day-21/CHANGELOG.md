@@ -7,3 +7,4 @@
 - 2026-01-21 19:01:53 - Refine numerical stability in shift_scheduler.py
 - 2026-01-21 19:02:19 - Add sample dataset and configuration for Automated University Timetable & Shift Scheduling with GA
 - 2026-01-21 19:07:57 - Add Automated University Timetable & Shift Scheduling with GA overview and learning objectives (follow-up 2)
+- 2026-01-21 21:00:08 - Add Automated University Timetable & Shift Scheduling with GA overview and learning objectives (follow-up 3)
