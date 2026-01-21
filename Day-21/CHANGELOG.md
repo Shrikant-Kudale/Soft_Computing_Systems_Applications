@@ -12,3 +12,4 @@
 - 2026-01-21 21:24:21 - Add sample dataset and configuration for Automated University Timetable & Shift Scheduling with GA (follow-up 5)
 - 2026-01-21 11:17:01 - Add sample dataset and configuration for Automated University Timetable & Shift Scheduling with GA
 - 2026-01-21 11:24:58 - Tidy README formatting and add references for Automated University Timetable & Shift Scheduling with GA
+- 2026-01-21 12:14:25 - Add worked examples and everyday use cases for Automated University Timetable & Shift Scheduling with GA
