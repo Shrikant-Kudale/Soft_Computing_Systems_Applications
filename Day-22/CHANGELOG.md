@@ -23,3 +23,4 @@
 - 2026-01-22 19:53:07 - Implement core routines for Particle Swarm Optimization (PSO) - Collective Intelligence in benchmarks.py
 - 2026-01-22 20:01:11 - Improve inline comments and docstrings in benchmarks.py
 - 2026-01-22 20:36:53 - Add demo walkthrough script output notes for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 2)
+- 2026-01-22 21:31:52 - Add edge-case handling and input validation to benchmarks.py (follow-up 3)
