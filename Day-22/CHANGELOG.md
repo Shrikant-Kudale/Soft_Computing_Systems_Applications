@@ -21,3 +21,4 @@
 - 2026-01-22 17:11:25 - Add demo walkthrough script output notes for Particle Swarm Optimization (PSO) - Collective Intelligence
 - 2026-01-22 17:14:05 - Tidy README formatting and add references for Particle Swarm Optimization (PSO) - Collective Intelligence
 - 2026-01-22 19:53:07 - Implement core routines for Particle Swarm Optimization (PSO) - Collective Intelligence in benchmarks.py
+- 2026-01-22 20:01:11 - Improve inline comments and docstrings in benchmarks.py
