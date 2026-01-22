@@ -1,3 +1,4 @@
 # Day-22 changelog
 
 - 2026-01-22 14:52:08 - Add edge-case handling and input validation to benchmarks.py
+- 2026-01-22 16:35:19 - Add benchmark and visualization hooks for Particle Swarm Optimization (PSO) - Collective Intelligence
