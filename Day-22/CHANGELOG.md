@@ -8,3 +8,4 @@
 - 2026-01-22 20:31:16 - Document mathematical formulation for Particle Swarm Optimization (PSO) - Collective Intelligence
 - 2026-01-22 20:36:38 - Tidy README formatting and add references for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 2)
 - 2026-01-22 21:42:47 - Document mathematical formulation for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 3)
+- 2026-01-22 22:15:25 - Add edge-case handling and input validation to benchmarks.py (follow-up 4)
