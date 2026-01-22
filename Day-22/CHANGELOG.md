@@ -3,3 +3,4 @@
 - 2026-01-22 14:52:08 - Add edge-case handling and input validation to benchmarks.py
 - 2026-01-22 16:35:19 - Add benchmark and visualization hooks for Particle Swarm Optimization (PSO) - Collective Intelligence
 - 2026-01-22 17:19:28 - Add Particle Swarm Optimization (PSO) - Collective Intelligence overview and learning objectives
+- 2026-01-22 18:24:29 - Implement core routines for Particle Swarm Optimization (PSO) - Collective Intelligence in benchmarks.py
