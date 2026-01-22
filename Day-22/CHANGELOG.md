@@ -12,3 +12,4 @@
 - 2026-01-22 22:22:58 - Update algorithm walkthrough steps for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 5)
 - 2026-01-22 09:21:09 - Refine numerical stability in benchmarks.py
 - 2026-01-22 09:24:55 - Add benchmark and visualization hooks for Particle Swarm Optimization (PSO) - Collective Intelligence
+- 2026-01-22 09:40:42 - Update algorithm walkthrough steps for Particle Swarm Optimization (PSO) - Collective Intelligence
