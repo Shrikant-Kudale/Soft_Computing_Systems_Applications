@@ -25,3 +25,4 @@
 - 2026-01-22 20:36:53 - Add demo walkthrough script output notes for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 2)
 - 2026-01-22 21:31:52 - Add edge-case handling and input validation to benchmarks.py (follow-up 3)
 - 2026-01-22 21:38:00 - Add worked examples and everyday use cases for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 4)
+- 2026-01-22 21:58:20 - Add demo walkthrough script output notes for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 5)
