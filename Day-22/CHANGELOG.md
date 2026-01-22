@@ -6,3 +6,4 @@
 - 2026-01-22 18:24:29 - Implement core routines for Particle Swarm Optimization (PSO) - Collective Intelligence in benchmarks.py
 - 2026-01-22 19:03:04 - Update algorithm walkthrough steps for Particle Swarm Optimization (PSO) - Collective Intelligence
 - 2026-01-22 20:31:16 - Document mathematical formulation for Particle Swarm Optimization (PSO) - Collective Intelligence
+- 2026-01-22 20:36:38 - Tidy README formatting and add references for Particle Swarm Optimization (PSO) - Collective Intelligence (follow-up 2)
