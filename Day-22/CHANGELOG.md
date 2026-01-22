@@ -18,3 +18,4 @@
 - 2026-01-22 14:07:45 - Add Particle Swarm Optimization (PSO) - Collective Intelligence overview and learning objectives
 - 2026-01-22 14:54:15 - Document mathematical formulation for Particle Swarm Optimization (PSO) - Collective Intelligence
 - 2026-01-22 16:41:36 - Add worked examples and everyday use cases for Particle Swarm Optimization (PSO) - Collective Intelligence
+- 2026-01-22 17:11:25 - Add demo walkthrough script output notes for Particle Swarm Optimization (PSO) - Collective Intelligence
