@@ -17,3 +17,4 @@
 - 2026-01-23 15:04:49 - Tidy README formatting and add references for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
 - 2026-01-23 16:27:36 - Update algorithm walkthrough steps for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
 - 2026-01-23 17:33:45 - Add demo walkthrough script output notes for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
+- 2026-01-23 17:49:29 - Add benchmark and visualization hooks for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
