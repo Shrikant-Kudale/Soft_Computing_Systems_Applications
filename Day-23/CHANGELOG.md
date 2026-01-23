@@ -14,3 +14,4 @@
 - 2026-01-23 14:11:17 - Document mathematical formulation for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
 - 2026-01-23 14:16:08 - Refine numerical stability in aco_vrp.py
 - 2026-01-23 14:23:04 - Improve inline comments and docstrings in aco_vrp.py
+- 2026-01-23 15:04:49 - Tidy README formatting and add references for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
