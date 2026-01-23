@@ -20,3 +20,4 @@
 - 2026-01-23 17:49:29 - Add benchmark and visualization hooks for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
 - 2026-01-23 18:12:17 - Add edge-case handling and input validation to aco_vrp.py
 - 2026-01-23 20:20:43 - Add worked examples and everyday use cases for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
+- 2026-01-23 21:07:35 - Add sample dataset and configuration for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
