@@ -22,3 +22,4 @@
 - 2026-01-23 20:20:43 - Add worked examples and everyday use cases for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
 - 2026-01-23 21:07:35 - Add sample dataset and configuration for Ant Colony Optimization (ACO) & Simulated Annealing (SA)
 - 2026-01-23 22:13:03 - Add demo walkthrough script output notes for Ant Colony Optimization (ACO) & Simulated Annealing (SA) (follow-up 2)
+- 2026-01-23 22:40:55 - Tidy README formatting and add references for Ant Colony Optimization (ACO) & Simulated Annealing (SA) (follow-up 3)
