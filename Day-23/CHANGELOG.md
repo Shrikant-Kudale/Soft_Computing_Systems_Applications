@@ -10,3 +10,4 @@
 - 2026-01-23 21:56:40 - Implement core routines for Ant Colony Optimization (ACO) & Simulated Annealing (SA) in aco_vrp.py (follow-up 3)
 - 2026-01-23 22:17:32 - Update algorithm walkthrough steps for Ant Colony Optimization (ACO) & Simulated Annealing (SA) (follow-up 4)
 - 2026-01-23 09:47:08 - Add Ant Colony Optimization (ACO) & Simulated Annealing (SA) overview and learning objectives
+- 2026-01-23 10:43:44 - Implement core routines for Ant Colony Optimization (ACO) & Simulated Annealing (SA) in aco_vrp.py
