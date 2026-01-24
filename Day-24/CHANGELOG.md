@@ -11,3 +11,4 @@
 - 2026-01-24 19:15:00 - Update algorithm walkthrough steps for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization (follow-up 5)
 - 2026-01-24 21:55:45 - Refine numerical stability in differential_evolution.py (follow-up 6)
 - 2026-01-24 09:47:28 - Refine numerical stability in differential_evolution.py
+- 2026-01-24 10:03:27 - Add sample dataset and configuration for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
