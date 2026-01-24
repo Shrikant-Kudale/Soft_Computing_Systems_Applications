@@ -17,3 +17,4 @@
 - 2026-01-24 11:59:28 - Add worked examples and everyday use cases for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
 - 2026-01-24 12:49:53 - Implement core routines for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization in differential_evolution.py
 - 2026-01-24 13:08:52 - Tidy README formatting and add references for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
+- 2026-01-24 13:52:40 - Improve inline comments and docstrings in differential_evolution.py
