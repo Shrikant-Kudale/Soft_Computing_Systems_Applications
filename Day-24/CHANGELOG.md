@@ -24,3 +24,4 @@
 - 2026-01-24 18:04:06 - Add Differential Evolution (DE) & NSGA-II Multi-Objective Optimization overview and learning objectives
 - 2026-01-24 19:47:03 - Refine numerical stability in differential_evolution.py (follow-up 2)
 - 2026-01-24 20:44:58 - Document mathematical formulation for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization (follow-up 3)
+- 2026-01-24 21:00:30 - Add worked examples and everyday use cases for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization (follow-up 4)
