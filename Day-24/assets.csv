@@ -1,0 +1,7 @@
+asset,expected_return,volatility
+Equity-India,0.12,0.2
+Equity-Global,0.1,0.17
+Gov-Bonds,0.06,0.05
+Corp-Bonds,0.075,0.08
+Gold,0.07,0.15
+REITs,0.09,0.18
