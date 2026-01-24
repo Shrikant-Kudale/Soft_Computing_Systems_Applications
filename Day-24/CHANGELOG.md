@@ -12,3 +12,4 @@
 - 2026-01-24 21:55:45 - Refine numerical stability in differential_evolution.py (follow-up 6)
 - 2026-01-24 09:47:28 - Refine numerical stability in differential_evolution.py
 - 2026-01-24 10:03:27 - Add sample dataset and configuration for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
+- 2026-01-24 10:22:10 - Add edge-case handling and input validation to differential_evolution.py
