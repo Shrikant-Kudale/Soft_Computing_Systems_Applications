@@ -19,3 +19,4 @@
 - 2026-01-24 13:08:52 - Tidy README formatting and add references for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
 - 2026-01-24 13:52:40 - Improve inline comments and docstrings in differential_evolution.py
 - 2026-01-24 15:30:20 - Document mathematical formulation for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
+- 2026-01-24 16:44:14 - Add demo walkthrough script output notes for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
