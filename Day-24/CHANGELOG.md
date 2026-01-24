@@ -26,3 +26,4 @@
 - 2026-01-24 20:44:58 - Document mathematical formulation for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization (follow-up 3)
 - 2026-01-24 21:00:30 - Add worked examples and everyday use cases for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization (follow-up 4)
 - 2026-01-24 21:02:00 - Add worked examples and everyday use cases for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization (follow-up 5)
+- 2026-01-24 21:30:04 - Document mathematical formulation for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization (follow-up 6)
