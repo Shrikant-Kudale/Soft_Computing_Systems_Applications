@@ -21,3 +21,4 @@
 - 2026-01-24 15:30:20 - Document mathematical formulation for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
 - 2026-01-24 16:44:14 - Add demo walkthrough script output notes for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
 - 2026-01-24 17:39:35 - Update algorithm walkthrough steps for Differential Evolution (DE) & NSGA-II Multi-Objective Optimization
+- 2026-01-24 18:04:06 - Add Differential Evolution (DE) & NSGA-II Multi-Objective Optimization overview and learning objectives
