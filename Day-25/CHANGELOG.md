@@ -18,3 +18,4 @@
 - 2026-01-25 15:14:35 - Implement core routines for ANFIS - Adaptive Neuro-Fuzzy Inference Systems in anfis.py
 - 2026-01-25 16:13:06 - Document mathematical formulation for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
 - 2026-01-25 16:50:40 - Add demo walkthrough script output notes for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
+- 2026-01-25 17:03:59 - Update algorithm walkthrough steps for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
