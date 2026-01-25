@@ -13,3 +13,4 @@
 - 2026-01-25 12:19:07 - Add sample dataset and configuration for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
 - 2026-01-25 12:20:11 - Add benchmark and visualization hooks for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
 - 2026-01-25 13:07:24 - Add ANFIS - Adaptive Neuro-Fuzzy Inference Systems overview and learning objectives
+- 2026-01-25 14:04:24 - Refine numerical stability in anfis.py
