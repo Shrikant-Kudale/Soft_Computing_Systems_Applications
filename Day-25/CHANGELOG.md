@@ -5,3 +5,4 @@
 - 2026-01-25 16:32:24 - Add worked examples and everyday use cases for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
 - 2026-01-25 17:02:09 - Add demo walkthrough script output notes for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
 - 2026-01-25 17:27:01 - Update algorithm walkthrough steps for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
+- 2026-01-25 18:49:48 - Document mathematical formulation for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
