@@ -9,3 +9,4 @@
 - 2026-01-25 21:01:35 - Document mathematical formulation for ANFIS - Adaptive Neuro-Fuzzy Inference Systems (follow-up 2)
 - 2026-01-25 21:50:43 - Implement core routines for ANFIS - Adaptive Neuro-Fuzzy Inference Systems in anfis.py (follow-up 3)
 - 2026-01-25 22:24:57 - Document mathematical formulation for ANFIS - Adaptive Neuro-Fuzzy Inference Systems (follow-up 4)
+- 2026-01-25 10:09:21 - Add edge-case handling and input validation to anfis.py
