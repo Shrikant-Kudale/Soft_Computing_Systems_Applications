@@ -22,3 +22,4 @@
 - 2026-01-25 17:43:35 - Improve inline comments and docstrings in anfis.py
 - 2026-01-25 17:46:08 - Add worked examples and everyday use cases for ANFIS - Adaptive Neuro-Fuzzy Inference Systems
 - 2026-01-25 18:02:57 - Improve inline comments and docstrings in anfis.py (follow-up 2)
+- 2026-01-25 19:01:32 - Add sample dataset and configuration for ANFIS - Adaptive Neuro-Fuzzy Inference Systems (follow-up 3)
