@@ -26,3 +26,4 @@
 - 2026-01-25 19:11:07 - Add ANFIS - Adaptive Neuro-Fuzzy Inference Systems overview and learning objectives (follow-up 4)
 - 2026-01-25 20:04:26 - Add ANFIS - Adaptive Neuro-Fuzzy Inference Systems overview and learning objectives (follow-up 5)
 - 2026-01-25 21:06:48 - Add ANFIS - Adaptive Neuro-Fuzzy Inference Systems overview and learning objectives (follow-up 6)
+- 2026-01-25 22:37:04 - Improve inline comments and docstrings in anfis.py (follow-up 7)
