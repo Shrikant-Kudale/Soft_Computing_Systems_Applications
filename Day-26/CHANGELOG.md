@@ -15,3 +15,4 @@
 - 2026-01-26 21:45:52 - Implement core routines for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems in fuzzy_rule_pruning.py (follow-up 6)
 - 2026-01-26 09:22:59 - Refine numerical stability in fuzzy_rule_pruning.py
 - 2026-01-26 10:18:20 - Add Neuro-Genetic & Fuzzy-Genetic Hybrid Systems overview and learning objectives
+- 2026-01-26 11:09:38 - Tidy README formatting and add references for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
