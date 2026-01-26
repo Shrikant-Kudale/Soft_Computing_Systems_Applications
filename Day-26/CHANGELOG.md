@@ -27,3 +27,4 @@
 - 2026-01-26 13:47:06 - Improve inline comments and docstrings in fuzzy_rule_pruning.py
 - 2026-01-26 17:31:54 - Add demo walkthrough script output notes for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems (follow-up 2)
 - 2026-01-26 20:01:56 - Tidy README formatting and add references for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems (follow-up 3)
+- 2026-01-26 20:23:50 - Refine numerical stability in fuzzy_rule_pruning.py (follow-up 4)
