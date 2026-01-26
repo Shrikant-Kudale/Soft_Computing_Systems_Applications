@@ -6,3 +6,4 @@
 - 2026-01-26 12:47:10 - Tidy README formatting and add references for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
 - 2026-01-26 12:53:50 - Refine numerical stability in fuzzy_rule_pruning.py
 - 2026-01-26 13:16:40 - Add benchmark and visualization hooks for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
+- 2026-01-26 14:17:08 - Document mathematical formulation for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
