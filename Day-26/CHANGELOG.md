@@ -8,3 +8,4 @@
 - 2026-01-26 13:16:40 - Add benchmark and visualization hooks for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
 - 2026-01-26 14:17:08 - Document mathematical formulation for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
 - 2026-01-26 15:03:35 - Update algorithm walkthrough steps for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
+- 2026-01-26 15:11:28 - Add edge-case handling and input validation to fuzzy_rule_pruning.py (follow-up 2)
