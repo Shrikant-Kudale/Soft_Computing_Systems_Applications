@@ -30,3 +30,4 @@
 - 2026-01-26 20:23:50 - Refine numerical stability in fuzzy_rule_pruning.py (follow-up 4)
 - 2026-01-26 20:29:21 - Add worked examples and everyday use cases for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems (follow-up 5)
 - 2026-01-26 20:39:12 - Improve inline comments and docstrings in fuzzy_rule_pruning.py (follow-up 6)
+- 2026-01-26 21:13:47 - Document mathematical formulation for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems (follow-up 7)
