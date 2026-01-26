@@ -21,3 +21,4 @@
 - 2026-01-26 12:19:37 - Update algorithm walkthrough steps for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
 - 2026-01-26 13:02:13 - Add benchmark and visualization hooks for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
 - 2026-01-26 13:21:08 - Add sample dataset and configuration for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
+- 2026-01-26 13:40:36 - Add worked examples and everyday use cases for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
