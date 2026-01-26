@@ -23,3 +23,4 @@
 - 2026-01-26 13:21:08 - Add sample dataset and configuration for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
 - 2026-01-26 13:40:36 - Add worked examples and everyday use cases for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
 - 2026-01-26 13:41:53 - Add demo walkthrough script output notes for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
+- 2026-01-26 13:45:30 - Document mathematical formulation for Neuro-Genetic & Fuzzy-Genetic Hybrid Systems
