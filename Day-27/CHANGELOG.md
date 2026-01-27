@@ -26,3 +26,4 @@
 - 2026-01-27 19:04:22 - Refine numerical stability in feature_selection.py (follow-up 2)
 - 2026-01-27 19:23:13 - Update algorithm walkthrough steps for Rough Set Theory - Pawlak Approximations & Attribute Reduction (follow-up 3)
 - 2026-01-27 19:42:27 - Add demo walkthrough script output notes for Rough Set Theory - Pawlak Approximations & Attribute Reduction (follow-up 4)
+- 2026-01-27 22:16:07 - Tidy README formatting and add references for Rough Set Theory - Pawlak Approximations & Attribute Reduction (follow-up 5)
