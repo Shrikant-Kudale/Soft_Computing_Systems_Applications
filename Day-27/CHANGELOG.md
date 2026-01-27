@@ -17,3 +17,4 @@
 - 2026-01-27 10:33:05 - Add sample dataset and configuration for Rough Set Theory - Pawlak Approximations & Attribute Reduction
 - 2026-01-27 10:58:58 - Add edge-case handling and input validation to feature_selection.py
 - 2026-01-27 11:25:03 - Implement core routines for Rough Set Theory - Pawlak Approximations & Attribute Reduction in feature_selection.py
+- 2026-01-27 14:00:08 - Update algorithm walkthrough steps for Rough Set Theory - Pawlak Approximations & Attribute Reduction
