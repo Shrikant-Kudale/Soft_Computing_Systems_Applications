@@ -8,3 +8,4 @@
 - 2026-01-27 18:17:56 - Add Rough Set Theory - Pawlak Approximations & Attribute Reduction overview and learning objectives
 - 2026-01-27 20:04:14 - Add demo walkthrough script output notes for Rough Set Theory - Pawlak Approximations & Attribute Reduction
 - 2026-01-27 20:28:08 - Add benchmark and visualization hooks for Rough Set Theory - Pawlak Approximations & Attribute Reduction (follow-up 2)
+- 2026-01-27 21:09:10 - Add edge-case handling and input validation to feature_selection.py (follow-up 3)
