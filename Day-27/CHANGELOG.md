@@ -5,3 +5,4 @@
 - 2026-01-27 16:21:22 - Document mathematical formulation for Rough Set Theory - Pawlak Approximations & Attribute Reduction
 - 2026-01-27 16:24:38 - Add benchmark and visualization hooks for Rough Set Theory - Pawlak Approximations & Attribute Reduction
 - 2026-01-27 17:55:23 - Refine numerical stability in feature_selection.py
+- 2026-01-27 18:17:56 - Add Rough Set Theory - Pawlak Approximations & Attribute Reduction overview and learning objectives
