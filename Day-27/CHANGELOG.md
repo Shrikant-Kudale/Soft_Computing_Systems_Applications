@@ -23,3 +23,4 @@
 - 2026-01-27 16:16:04 - Document mathematical formulation for Rough Set Theory - Pawlak Approximations & Attribute Reduction
 - 2026-01-27 16:38:26 - Improve inline comments and docstrings in feature_selection.py
 - 2026-01-27 16:38:56 - Tidy README formatting and add references for Rough Set Theory - Pawlak Approximations & Attribute Reduction
+- 2026-01-27 19:04:22 - Refine numerical stability in feature_selection.py (follow-up 2)
