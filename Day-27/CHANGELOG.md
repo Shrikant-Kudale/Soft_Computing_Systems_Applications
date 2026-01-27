@@ -20,3 +20,4 @@
 - 2026-01-27 14:00:08 - Update algorithm walkthrough steps for Rough Set Theory - Pawlak Approximations & Attribute Reduction
 - 2026-01-27 15:12:36 - Add Rough Set Theory - Pawlak Approximations & Attribute Reduction overview and learning objectives
 - 2026-01-27 15:30:33 - Add worked examples and everyday use cases for Rough Set Theory - Pawlak Approximations & Attribute Reduction
+- 2026-01-27 16:16:04 - Document mathematical formulation for Rough Set Theory - Pawlak Approximations & Attribute Reduction
