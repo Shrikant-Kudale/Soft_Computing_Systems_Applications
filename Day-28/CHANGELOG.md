@@ -20,3 +20,4 @@
 - 2026-01-28 15:54:05 - Implement core routines for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief in bayesian_belief.py
 - 2026-01-28 16:27:17 - Document mathematical formulation for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief
 - 2026-01-28 16:39:41 - Add edge-case handling and input validation to bayesian_belief.py
+- 2026-01-28 17:17:03 - Tidy README formatting and add references for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief
