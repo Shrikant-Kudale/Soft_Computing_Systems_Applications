@@ -15,3 +15,4 @@
 - 2026-01-28 12:27:08 - Refine numerical stability in bayesian_belief.py
 - 2026-01-28 12:35:12 - Add benchmark and visualization hooks for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief
 - 2026-01-28 13:45:11 - Add worked examples and everyday use cases for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief
+- 2026-01-28 15:26:16 - Add demo walkthrough script output notes for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief
