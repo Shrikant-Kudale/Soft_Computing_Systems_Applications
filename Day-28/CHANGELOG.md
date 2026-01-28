@@ -23,3 +23,4 @@
 - 2026-01-28 17:17:03 - Tidy README formatting and add references for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief
 - 2026-01-28 18:22:49 - Update algorithm walkthrough steps for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief
 - 2026-01-28 20:23:00 - Add worked examples and everyday use cases for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief (follow-up 2)
+- 2026-01-28 22:31:09 - Add sample dataset and configuration for Probabilistic Reasoning, Dempster-Shafer Evidence Theory & Bayesian Belief (follow-up 3)
