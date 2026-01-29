@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Asha",
+    "age": 24,
+    "sex": "F",
+    "weight_kg": 62,
+    "height_cm": 165,
+    "activity": 5,
+    "goal": -4
+  },
+  {
+    "name": "Rohan",
+    "age": 29,
+    "sex": "M",
+    "weight_kg": 70,
+    "height_cm": 175,
+    "activity": 8,
+    "goal": 4
+  },
+  {
+    "name": "Meera",
+    "age": 55,
+    "sex": "F",
+    "weight_kg": 68,
+    "height_cm": 160,
+    "activity": 3,
+    "goal": 0
+  }
+]
