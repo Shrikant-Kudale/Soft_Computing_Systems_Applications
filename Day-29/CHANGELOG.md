@@ -13,3 +13,4 @@
 - 2026-01-29 10:52:13 - Add Personalized Diet, Fitness & Calorie Recommendation Engine overview and learning objectives
 - 2026-01-29 11:23:45 - Add demo walkthrough script output notes for Personalized Diet, Fitness & Calorie Recommendation Engine
 - 2026-01-29 13:10:58 - Update algorithm walkthrough steps for Personalized Diet, Fitness & Calorie Recommendation Engine
+- 2026-01-29 13:13:04 - Add worked examples and everyday use cases for Personalized Diet, Fitness & Calorie Recommendation Engine
