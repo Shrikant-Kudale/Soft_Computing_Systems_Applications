@@ -16,3 +16,4 @@
 - 2026-01-29 13:13:04 - Add worked examples and everyday use cases for Personalized Diet, Fitness & Calorie Recommendation Engine
 - 2026-01-29 13:16:55 - Document mathematical formulation for Personalized Diet, Fitness & Calorie Recommendation Engine
 - 2026-01-29 13:47:23 - Add edge-case handling and input validation to evolutionary_meal_planner.py
+- 2026-01-29 14:00:50 - Tidy README formatting and add references for Personalized Diet, Fitness & Calorie Recommendation Engine
