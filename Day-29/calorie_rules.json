@@ -1,0 +1,165 @@
+{
+  "inputs": {
+    "age": {
+      "universe": [
+        15,
+        80,
+        201
+      ],
+      "terms": {
+        "young": [
+          "tri",
+          [
+            15.0,
+            15.0,
+            47.5
+          ]
+        ],
+        "adult": [
+          "tri",
+          [
+            15.0,
+            47.5,
+            80.0
+          ]
+        ],
+        "senior": [
+          "tri",
+          [
+            47.5,
+            80.0,
+            80.0
+          ]
+        ]
+      }
+    },
+    "activity": {
+      "universe": [
+        0,
+        10,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            10.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            5.0,
+            10.0,
+            10.0
+          ]
+        ]
+      }
+    },
+    "goal": {
+      "universe": [
+        -5,
+        5,
+        201
+      ],
+      "terms": {
+        "lose": [
+          "tri",
+          [
+            -5.0,
+            -5.0,
+            0.0
+          ]
+        ],
+        "maintain": [
+          "tri",
+          [
+            -5.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "gain": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            5.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "factor": {
+      "universe": [
+        -25,
+        25,
+        201
+      ],
+      "terms": {
+        "big_cut": [
+          "tri",
+          [
+            -25.0,
+            -25.0,
+            -12.5
+          ]
+        ],
+        "cut": [
+          "tri",
+          [
+            -25.0,
+            -12.5,
+            0.0
+          ]
+        ],
+        "hold": [
+          "tri",
+          [
+            -12.5,
+            0.0,
+            12.5
+          ]
+        ],
+        "add": [
+          "tri",
+          [
+            0.0,
+            12.5,
+            25.0
+          ]
+        ],
+        "big_add": [
+          "tri",
+          [
+            12.5,
+            25.0,
+            25.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "goal=lose and activity=low -> factor=cut",
+    "goal=lose and activity=medium -> factor=cut",
+    "goal=lose and activity=high -> factor=hold",
+    "goal=maintain -> factor=hold",
+    "goal=gain and activity=high -> factor=big_add",
+    "goal=gain and activity=medium -> factor=add",
+    "goal=gain and activity=low -> factor=add",
+    "age=senior and goal=lose -> factor=hold",
+    "age=young and goal=gain -> factor=add"
+  ]
+}
