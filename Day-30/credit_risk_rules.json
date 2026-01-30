@@ -1,0 +1,148 @@
+{
+  "inputs": {
+    "pattern": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "debt": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "history": {
+      "universe": [
+        0,
+        20,
+        201
+      ],
+      "terms": {
+        "short": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            10.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            10.0,
+            20.0
+          ]
+        ],
+        "long": [
+          "tri",
+          [
+            10.0,
+            20.0,
+            20.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "risk": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "pattern=high -> risk=high",
+    "pattern=low -> risk=low",
+    "pattern=medium and debt=high -> risk=high",
+    "pattern=medium and debt=medium -> risk=medium",
+    "pattern=medium and debt=low -> risk=low",
+    "history=long and debt=low -> risk=low",
+    "history=short and debt=high -> risk=high",
+    "pattern=medium and history=short -> risk=medium"
+  ]
+}
