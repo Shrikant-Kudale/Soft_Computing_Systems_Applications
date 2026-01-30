@@ -14,3 +14,4 @@
 - 2026-01-30 13:45:11 - Add benchmark and visualization hooks for Fuzzy-Neural Credit Scoring & Fraud Detection System
 - 2026-01-30 13:48:56 - Add Fuzzy-Neural Credit Scoring & Fraud Detection System overview and learning objectives
 - 2026-01-30 13:57:51 - Improve inline comments and docstrings in credit_scoring.py
+- 2026-01-30 14:22:14 - Document mathematical formulation for Fuzzy-Neural Credit Scoring & Fraud Detection System
