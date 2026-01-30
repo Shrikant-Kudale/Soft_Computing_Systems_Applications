@@ -1,0 +1,150 @@
+{
+  "inputs": {
+    "pattern": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "anomaly": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "velocity": {
+      "universe": [
+        0,
+        10,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            5.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            5.0,
+            10.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            5.0,
+            10.0,
+            10.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "alert": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "pattern=high and anomaly=high -> alert=high",
+    "pattern=high and anomaly=medium -> alert=high",
+    "pattern=high and anomaly=low -> alert=medium",
+    "pattern=medium and anomaly=high -> alert=high",
+    "pattern=medium and anomaly=medium -> alert=medium",
+    "pattern=medium and anomaly=low -> alert=low",
+    "pattern=low and anomaly=high -> alert=medium",
+    "pattern=low and anomaly=medium -> alert=low",
+    "pattern=low and anomaly=low -> alert=low",
+    "velocity=high and anomaly=medium -> alert=high"
+  ]
+}
