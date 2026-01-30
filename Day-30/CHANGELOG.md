@@ -22,3 +22,4 @@
 - 2026-01-30 20:04:07 - Tidy README formatting and add references for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 3)
 - 2026-01-30 20:34:40 - Update algorithm walkthrough steps for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 4)
 - 2026-01-30 21:21:32 - Add demo walkthrough script output notes for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 5)
+- 2026-01-30 21:56:43 - Add edge-case handling and input validation to credit_scoring.py (follow-up 6)
