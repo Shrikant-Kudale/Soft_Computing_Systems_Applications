@@ -21,3 +21,4 @@
 - 2026-01-30 18:28:50 - Tidy README formatting and add references for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 2)
 - 2026-01-30 20:04:07 - Tidy README formatting and add references for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 3)
 - 2026-01-30 20:34:40 - Update algorithm walkthrough steps for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 4)
+- 2026-01-30 21:21:32 - Add demo walkthrough script output notes for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 5)
