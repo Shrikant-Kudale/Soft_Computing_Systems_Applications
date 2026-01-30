@@ -4,3 +4,4 @@
 - 2026-01-30 19:23:12 - Improve inline comments and docstrings in credit_scoring.py
 - 2026-01-30 20:43:06 - Implement core routines for Fuzzy-Neural Credit Scoring & Fraud Detection System in credit_scoring.py
 - 2026-01-30 21:41:29 - Add sample dataset and configuration for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 2)
+- 2026-01-30 22:02:58 - Tidy README formatting and add references for Fuzzy-Neural Credit Scoring & Fraud Detection System (follow-up 3)
