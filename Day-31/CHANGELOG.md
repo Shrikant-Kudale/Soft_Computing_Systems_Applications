@@ -5,3 +5,4 @@
 - 2026-01-31 18:34:21 - Improve inline comments and docstrings in anfis_forecaster.py
 - 2026-01-31 18:57:28 - Add End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller overview and learning objectives (follow-up 2)
 - 2026-01-31 19:55:30 - Add End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller overview and learning objectives (follow-up 3)
+- 2026-01-31 21:18:35 - Implement core routines for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller in anfis_forecaster.py (follow-up 4)
