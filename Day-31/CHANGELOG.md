@@ -17,3 +17,4 @@
 - 2026-01-31 19:22:39 - Improve inline comments and docstrings in anfis_forecaster.py
 - 2026-01-31 20:09:35 - Add demo walkthrough script output notes for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
 - 2026-01-31 21:05:27 - Implement core routines for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller in anfis_forecaster.py
+- 2026-01-31 21:47:46 - Add edge-case handling and input validation to anfis_forecaster.py
