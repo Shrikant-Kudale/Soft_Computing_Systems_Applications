@@ -1,0 +1,189 @@
+{
+  "inputs": {
+    "temp": {
+      "universe": [
+        10,
+        40,
+        201
+      ],
+      "terms": {
+        "cold": [
+          "tri",
+          [
+            10.0,
+            10.0,
+            25.0
+          ]
+        ],
+        "comfortable": [
+          "tri",
+          [
+            10.0,
+            25.0,
+            40.0
+          ]
+        ],
+        "hot": [
+          "tri",
+          [
+            25.0,
+            40.0,
+            40.0
+          ]
+        ]
+      }
+    },
+    "occupancy": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "empty": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "partial": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "full": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "daylight": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "dark": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "dim": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "bright": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "hvac_level": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    },
+    "lighting_level": {
+      "universe": [
+        0,
+        100,
+        201
+      ],
+      "terms": {
+        "low": [
+          "tri",
+          [
+            0.0,
+            0.0,
+            50.0
+          ]
+        ],
+        "medium": [
+          "tri",
+          [
+            0.0,
+            50.0,
+            100.0
+          ]
+        ],
+        "high": [
+          "tri",
+          [
+            50.0,
+            100.0,
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "rules": [
+    "temp=hot and occupancy=full -> hvac_level=high",
+    "temp=hot and occupancy=partial -> hvac_level=medium",
+    "temp=hot and occupancy=empty -> hvac_level=low",
+    "temp=comfortable and occupancy=full -> hvac_level=medium",
+    "temp=comfortable and occupancy=partial -> hvac_level=low",
+    "temp=comfortable and occupancy=empty -> hvac_level=low",
+    "temp=cold and occupancy=full -> hvac_level=medium",
+    "temp=cold and occupancy=partial -> hvac_level=low",
+    "temp=cold and occupancy=empty -> hvac_level=low",
+    "occupancy=empty -> lighting_level=low",
+    "occupancy=partial and daylight=dark -> lighting_level=medium",
+    "occupancy=partial and daylight=dim -> lighting_level=medium",
+    "occupancy=partial and daylight=bright -> lighting_level=low",
+    "occupancy=full and daylight=dark -> lighting_level=high",
+    "occupancy=full and daylight=dim -> lighting_level=medium",
+    "occupancy=full and daylight=bright -> lighting_level=low"
+  ]
+}
