@@ -11,3 +11,4 @@
 - 2026-01-31 11:48:06 - Update algorithm walkthrough steps for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
 - 2026-01-31 15:15:16 - Add benchmark and visualization hooks for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
 - 2026-01-31 16:06:55 - Add End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller overview and learning objectives
+- 2026-01-31 17:16:56 - Document mathematical formulation for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
