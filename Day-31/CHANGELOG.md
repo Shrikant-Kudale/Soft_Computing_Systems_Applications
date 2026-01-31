@@ -13,3 +13,4 @@
 - 2026-01-31 16:06:55 - Add End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller overview and learning objectives
 - 2026-01-31 17:16:56 - Document mathematical formulation for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
 - 2026-01-31 18:33:46 - Tidy README formatting and add references for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
+- 2026-01-31 18:41:45 - Add sample dataset and configuration for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
