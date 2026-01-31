@@ -15,3 +15,4 @@
 - 2026-01-31 18:33:46 - Tidy README formatting and add references for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
 - 2026-01-31 18:41:45 - Add sample dataset and configuration for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
 - 2026-01-31 19:22:39 - Improve inline comments and docstrings in anfis_forecaster.py
+- 2026-01-31 20:09:35 - Add demo walkthrough script output notes for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
