@@ -9,3 +9,4 @@
 - 2026-01-31 10:55:22 - Refine numerical stability in anfis_forecaster.py
 - 2026-01-31 11:25:54 - Add worked examples and everyday use cases for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
 - 2026-01-31 11:48:06 - Update algorithm walkthrough steps for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
+- 2026-01-31 15:15:16 - Add benchmark and visualization hooks for End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller
