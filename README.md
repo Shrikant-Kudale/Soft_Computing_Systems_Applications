@@ -51,21 +51,3 @@ A 31-day sprint (January 1-31, 2026) building soft-computing systems from scratc
 | Day-29 | 2026-01-29 | [Daily Use Case: Personalized Diet, Fitness & Calorie Recommendation Engine](Day-29/README.md) |
 | Day-30 | 2026-01-30 | [Daily Use Case: Fuzzy-Neural Credit Scoring & Fraud Detection System](Day-30/README.md) |
 | Day-31 | 2026-01-31 | [End-to-End Capstone: Smart Campus Microgrid & Autonomous Building Controller](Day-31/README.md) |
-
-## Layout
-- `Day-XX/` each has `README.md`, `metadata.json`, code and data files.
-- `softcomp_lib/` shared fuzzy, GA, PSO and ANFIS modules (copies of the day sources).
-- `repo_metadata.json` manifest; `backdate_commit_pipeline.py` creates the dated git history.
-
-## Quick start
-```bash
-pip install -r requirements.txt
-cd Day-06 && python tipper_demo.py
-```
-
-## Building the git history
-```bash
-python backdate_commit_pipeline.py     # asks min/max commits per day
-git remote add origin <your-repo-url>
-git push -u origin main
-```
